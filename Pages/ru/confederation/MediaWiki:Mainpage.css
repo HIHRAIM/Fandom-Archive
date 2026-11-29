@@ -368,6 +368,18 @@ body.page-Confederation_Ukrainian .page.has-right-rail .page__right-rail, body.p
 	transform:rotate(180deg);
 }
 
+.confe-mp-wikibox:not(:has(.wikibox__wiki:nth-child(4))) .confe-mp-wikibox__seemore {
+	display:none;
+}
+
+.confe-mp-wikibox__wikis {
+	scroll-behavior:auto;
+}
+
+.confe-mp-wikibox.mw-collapsed .wikibox__wiki-clone {
+	display:none;
+}
+
 .wikibox__wiki {
 	padding:1rem;
 	background-color:var(--confe-background);
@@ -542,4 +554,57 @@ body.page-Confederation_Ukrainian .page.has-right-rail .page__right-rail, body.p
 .confe-mp-disclaimer:hover {
 	background-color:rgba(var(--theme-sticky-nav-background-color--rgb), 0.3);
 	transform:translateY(-3px);
+}
+
+/* ==== Узкие экраны ==== */
+@media (max-width:1023px) {
+	.main-page-tag-lcs-exploded {
+		width:auto;
+		float:none;
+	}
+
+	.main-page-tag-rcs {
+		column-count:auto;
+		padding:0;
+	}
+}
+
+@media (max-width:767px) {
+	.confe-top {
+		flex-direction:column;
+		gap:1rem;
+		text-align:center;
+	}
+
+	.confe-top img {
+		width:110px;
+		height:auto;
+	}
+
+	.confe-container, .confe-box, .confe-mp-disclaimer, .confe-top__subheader, .wikibox__text {
+		font-size:16px;
+		line-height:1.6;
+	}
+
+	.wikibox__wiki {
+		flex-basis:calc((100% - 1rem) / 2);
+	}
+
+	.confe-button, .confe-button.inline {
+		display:block;
+		margin:.75rem 0 0;
+		padding:.8em 1.25em;
+		text-align:center;
+	}
+
+	.confe-mp-wikibox__seemore {
+		width:2.75rem;
+		height:2.75rem;
+	}
+}
+
+@media (hover:none) {
+	.confe-top__border:hover, .confe-container:hover, .confe-box:hover, .confe-mp-disclaimer:hover {
+		transform:none;
+	}
 }
