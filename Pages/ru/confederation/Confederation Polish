@@ -1,0 +1,81 @@
+<div class="confe-top__border">
+<div class="confe-top">[[File:Site-logo.png|150px|link=]]
+<div class="confe-top__main">
+<div class="confe-top__header">Słowiańska Konfederacja</div>
+<div class="confe-top__subheader">Jesteśmy społecznością członków różnych projektów wiki! Naszym celem jest wsparcie słowiańskojęzycznych projektów, wymiana wiedzy i doświadczenia, a także spędzanie wolnego czasu na rozmowach i wydarzeniach.
+<div class="confe-top__header2">'''{{#invoke:Mainpage|getThree|lang=pl}}'''</div></div></div></div></div><div id="confe-main"></div>
+<mainpage-leftcolumn-start />
+<div class="confe-container">
+<h2>Co posiada Konfederacja?</h2>
+Pokrótce to przedstawimy! Nasz system dowodzenia składa się z '''[[Senat/pl|Senatu]]''', '''[[Dyrektoriat/pl|Dyrektoriatu]]''', '''[[Wikiserwis/pl|Wikiserwisu]]''', projektów wiki oraz ich członków.<br><span class="ph-bold ph-bank"></span> '''Senat''' funkcję ustawodawczą i podejmuje decyzje w najważniejszych sprawach.<br><span class="ph-bold ph-users-three"></span> '''Dyrektoriat'''  składająca się z przedstawicieli związku projektów wiki. Może bezpośrednio składać pomysły do Senatu.<br><span class="ph-bold ph-user-gear"></span> '''Wikiserwis''' - nasza organizacja wolontariuszy, którzy pomagają przy wiki projektach.<br>
+Projekty wiki będące w Stowarzyszeniu są całkowicie autonomiczne, natomiast izby Parlamentu działają ściśle według [[Konstytucja Konfederacji/pl|Konstytucji]].</div>
+
+<div class="confe-container articles">
+<h2>Lista stron</h2>
+<div style="display:flex;">
+<div style="flex:1;">
+<h3>Кonfederacja</h3>
+<div class="punkt">[[Konstytucja Konfederacji/pl|Konstytucja]]</div><div class="punkt">[[Senat/pl|Senat]]</div><div class="punkt">[[Dyrektoriat/pl|Dyrektoriat]]</div><div class="punkt">[[Wikiserwis/pl|Wikiserwis]]</div><div class="punkt">[[Suprakonfederacja/pl|Suprakonfederacja]]</div><div class="podpunkt"><span class="ph-bold ph-arrow-bend-down-right"></span>[[Traktat Suprakonfederacyjny/pl|Traktat Suprakonfederacyjny]]</div><div class="podpunkt"><span class="ph-bold ph-arrow-bend-down-right"></span>[[Suprakonfederacyjne Wikolimpiady/pl|Suprakonfederacyjne Wikolimpiady]]</div>
+<h3>Dołączenie</h3>
+<div class="podpunkt"><span class="ph-bold ph-arrow-bend-down-right"></span> [[Dołączenie do Stowarzyszenia/pl|do Konfederacji]]</div><div class="podpunkt"><span class="ph-bold ph-arrow-bend-down-right"></span> [[Wikiserwis/pl#Rekrutacja|do Wikiserwisu]]</div><div class="podpunkt"><span class="ph-bold ph-arrow-bend-down-right"></span> [[Parlament/pl#Senat|do Senatu]]</div>
+</div>
+<div style="flex:1;">
+<h3>Podrzędne</h3>
+<div class="punkt">[[Święta/pl|Święta]]</div><div class="podpunkt"><span class="ph-bold ph-arrow-bend-down-right"></span> [[Święta/pl#4-11_kwietnia_—_Tydzień_Konfederacji|Tydzień Konfederacji]]</div><div class="podpunkt"><span class="ph-bold ph-arrow-bend-down-right"></span> [[Święta/pl#25_kwietnia_—_Dzień_zjednoczenia|Dzień zjednoczenia]]</div><div class="punkt">[[Słowniczek/pl|Słowniczek]]</div><div class="punkt">[[:Категория:Архив|Archiwum]]</div>
+</div>
+</div></div>
+
+<div class="confe-container">
+<h2>Dołącz do nas!</h2>
+Przystępując do Stowarzyszenia będziesz mógł współpracować z innymi jego członkami, prosić i otrzymać wsparcie techniczne, projektowe i dyplomatyczne, a także ubiegać się o tymczasowy patronat nad projektem, w przypadku braku aktywnych członków administracji. Akceptujemy wszystkie wiki, niezależnie od jej tematu, w dowolnym języku słowiańskim. Możesz dołączyć w każdej chwili! Jeśli jesteś zainteresowany, przeczytaj [[Dołączenie do Konfederacji/pl|ten artykuł]].</div>
+
+<div class="confe-container">
+<h2>Zawsze jesteśmy otwarci na nowych towarzyszy</h2>
+Jesteś chętny pomóc projektom wiki, kiedy tylko jest to możliwe?
+* Dobrze znasz wikitekst, CSS, JS lub Lua,
+* potrafisz korzystać z AWB lub PWB,
+* potrafisz przetłumaczyć tekst w obcym języku lepiej niż Tłumacz Google,
+* jesteś dobry w projektowaniu i gramatyce?
+W takim razie w każdej chwili możesz wysłać swój wniosek o dołączenie do Wikiserwisu na naszym [https://discord.gg/5XSGrEHpTT serwerze Discord] na [https://discord.com/channels/869581908277866526/1242885760609288224 tym kanale].
+</div>
+<mainpage-endcolumn />
+<mainpage-rightcolumn-start />
+<div class="confe-container">
+<h2>Discord</h2>
+Chcesz porozmawiać z naszymi redaktorami i być na bieżąco z aktualnościami dotyczącymi Konfederacji? Dołącz do naszego serwera Discord!
+[https://discord.gg/5XSGrEHpTT <div class="confe-button inline"><span class="ph-bold ph-discord-logo"></span> Dołącz</div>]</div>
+
+<div class="confe-container">
+<h2>Pytania</h2>
+W przypadku jakichkolwiek pytań i sugestii dotyczących Związku Wiki, możesz skontaktować się z naszym Prezesem:
+
+[[Message Wall:HIHRAIM|<div class="confe-button inline">Kontakt</div>]]</div>
+
+<div class="confe-container">
+<h2>Ciekawostka</h2>
+{{Fakty/pl}}</div>
+<mainpage-endcolumn />
+{{Clear}}<div class="confe-members">
+<center><h1>Nasi uczestnicy</h1></center>
+<tabber>
+Polskie Wiki=
+{{Заглавная/Участники/pl}}
+|-|
+Białoruskie Wiki=
+{{Заглавная/Участники/be}}
+|-|
+Rosyjskie Wiki=
+{{Заглавная/Участники/ru}}
+|-|
+Ukraińskie Wiki=
+{{Заглавная/Участники/uk}}</div>
+</tabber>
+
+<div class="confe-container">
+<h2>Partnerzy</h2>
+{{Заглавная/Партнёры}}
+</div>
+
+<div class="confe-mp-disclaimer">
+Słowiańska Konfederacja to wirtualna społeczność informacyjno-rozrywkowa stworzona w celu wymiany wiedzy i wartości kulturowych pomiędzy jej uczestnikami. Nie jesteśmy powiązani z Fandom, Inc. i jego usług, w tym platformy Fandom.<br>Słowiańska Konfederacja nie propaguje narodowego, politycznego i etnicznego panslawizmu ani żadnych innych ruchów nacjonalistycznych czy politycznych. Nasza społeczność angażuje się w tworzenie bezpiecznej, humanitarnej i tolerancyjnej przestrzeni dla wszystkich uczestników.</div>
+__NOTOC__[[Категория:Słowiańska Konfederacja/pl]]{{Languages/MP}}{{DISPLAYTITLE:Strona główna}}
