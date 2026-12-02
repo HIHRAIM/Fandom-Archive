@@ -1,0 +1,583 @@
+/* == Импорты == */
+/* === Конфедерация === */
+@import url("/ru/load.php?mode=articles&only=styles&articles=u:ru.confederation:MediaWiki:Animations.css|u:ru.confederation:MediaWiki:Profiles.css|u:ru.confederation:MediaWiki:Leaderboard.css");
+
+/* === Стили шаблонов и заглавной === */
+@import url("/ru/load.php?mode=articles&articles=MediaWiki:Templates.css|MediaWiki:Mainpage.css&only=styles");
+
+/* === Шрифты === */
+@import url("https://fonts.googleapis.com/css2?family=Tiny5&display=swap");
+@import url("https://unpkg.com/@phosphor-icons/web@2.0.3/src/bold/style.css");
+
+/* == Оформление вики == */
+/* === Переменные === */
+body {
+	--px-red:#a72831;
+	--px-red--rgb:167,40,49;
+	--px-red-text:#a72831;
+	--px-red-deep:#7d1b23;
+	--px-flame:#f78b0e;
+	--px-white:#fff;
+	--px-ink:#3f3f3f;
+	--px-gui:#c6c6c6;
+	--px-gui-hi:#fff;
+	--px-gui-lo:#555;
+	--px-slot:#8b8b8b;
+	--px-slot-hi:#fff;
+	--px-slot-lo:#373737;
+	--px-outline:#8b8b8b;
+	--px-frame-hi:#fff;
+	--px-frame-lo:#d6d6d6;
+	--px-tab:#e2e2e2;
+	--px-button:#6f6f6f;
+	--px-button-hi:#a8a8a8;
+	--px-button-lo:#3f3f3f;
+	--px-text:var(--theme-page-text-color);
+	--px-muted:rgba(var(--theme-page-text-color--rgb),0.72);
+	--px-line:rgba(var(--theme-page-text-color--rgb),0.16);
+	--px-surface:rgba(var(--theme-page-text-color--rgb),0.05);
+	--px-fill:var(--theme-page-background-color);
+	--px-pixel:"Tiny5","Rubik",sans-serif;
+	--px-notch:polygon(0 2px,2px 2px,2px 0,calc(100% - 2px) 0,calc(100% - 2px) 2px,100% 2px,100% calc(100% - 2px),calc(100% - 2px) calc(100% - 2px),calc(100% - 2px) 100%,2px 100%,2px calc(100% - 2px),0 calc(100% - 2px));
+	--px-bevel:inset 2px 2px 0 var(--px-frame-hi),inset -2px -2px 0 var(--px-frame-lo);
+	--px-gui-bevel:inset 2px 2px 0 var(--px-gui-hi),inset -2px -2px 0 var(--px-gui-lo);
+	--px-slot-bevel:inset 2px 2px 0 var(--px-slot-lo),inset -2px -2px 0 var(--px-slot-hi);
+	--px-button-bevel:inset 2px 2px 0 var(--px-button-hi),inset -2px -2px 0 var(--px-button-lo);
+}
+
+body.theme-fandomdesktop-dark,
+body.theme-fandommobile-dark {
+	--px-red-text:#ff7a82;
+	--px-red-deep:#5c1218;
+	--px-ink:#e3e3e3;
+	--px-gui:#2b2b2b;
+	--px-gui-hi:#474747;
+	--px-gui-lo:#121212;
+	--px-slot:#5c5c5c;
+	--px-slot-hi:#8a8a8a;
+	--px-slot-lo:#1c1c1c;
+	--px-outline:#050505;
+	--px-frame-hi:#3a3a3a;
+	--px-frame-lo:#1a1a1a;
+	--px-tab:#232323;
+	--px-button:#4a4a4a;
+	--px-button-hi:#6e6e6e;
+	--px-button-lo:#222;
+}
+
+/* === Углы контейнеров страницы === */
+.page__main {
+	border-radius:0;
+}
+
+/* == Шапка вики == */
+/* === Название === */
+.fandom-community-header__community-name {
+	font-family:var(--px-pixel);
+	font-weight:400;
+	letter-spacing:0;
+	text-shadow:2px 2px 0 rgba(0,0,0,0.45);
+}
+
+/* === Выпадающие меню === */
+.fandom-community-header .wds-dropdown__content,
+.fandom-sticky-header .wds-dropdown__content {
+	border:2px solid var(--px-outline);
+	border-radius:0;
+	box-shadow:var(--px-bevel),0 6px 0 rgba(0,0,0,0.12);
+}
+
+
+/* === Часы === */
+.fandom-community-header #UTCClock {
+	color:inherit;
+	font-size:12px;
+	font-weight:500;
+	letter-spacing:normal;
+	text-transform:uppercase;
+}
+
+/* == Интерфейс статей == */
+/* === Заголовки === */
+.page-header__title,
+.page-content .mw-parser-output :is(h2,h3):has(> .mw-headline) {
+	font-family:var(--px-pixel);
+	font-weight:400;
+	letter-spacing:0;
+}
+
+.page-content .mw-parser-output h2:has(> .mw-headline) {
+	border-bottom:2px solid var(--px-line);
+}
+
+/* === Содержание === */
+.page-content #toc,
+#sticky-toc {
+	border:2px solid var(--px-outline);
+	border-radius:0;
+	background-color:var(--px-fill);
+	box-shadow:var(--px-bevel);
+	clip-path:var(--px-notch);
+}
+
+.page-content #toc .toctitle h2,
+#sticky-toc .toctitle h2 {
+	font-family:var(--px-pixel);
+	font-size:16px;
+	font-weight:400;
+}
+
+/* === Таблицы === */
+.page-content .wikitable {
+	border-color:var(--px-outline);
+}
+
+.page-content .wikitable > tr > th,
+.page-content .wikitable > * > tr > th {
+	border-color:var(--px-gui-lo);
+	background-color:var(--px-gui);
+	box-shadow:inset 1px 1px 0 var(--px-gui-hi);
+	color:var(--px-ink);
+	font-weight:500;
+}
+
+/* == Правая рельса == */
+/* === Подложка === */
+body .page__right-rail .right-rail-wrapper > .rail-tabs-content,
+body .page__right-rail .right-rail-wrapper.has-rail-tabs > .rail-tabs-content,
+body .page__right-rail .right-rail-wrapper.has-rail-tabs:not(:has(.rail-tabs-strip)) > .rail-tabs-content,
+body .page__right-rail .rail-tabs-strip {
+	border-radius:0;
+}
+
+body .page__right-rail .right-rail-wrapper > .rail-tabs-content,
+body .page__right-rail .right-rail-wrapper.has-rail-tabs > .rail-tabs-content,
+body .page__right-rail .right-rail-wrapper.has-rail-tabs:not(:has(.rail-tabs-strip)) > .rail-tabs-content {
+	display:flow-root;
+	padding:16px 16px 0;
+}
+
+/* === Контейнеры === */
+body .page__right-rail .right-rail-wrapper .auth-right-rail,
+body .page__right-rail .right-rail-wrapper .wds-widget-frame,
+body .page__right-rail .rail-module:not(#WikiaAdInContentPlaceHolder):not(.recent-images-module),
+body .page__right-rail .AchievementsModule,
+body .page__right-rail .content-review__widget {
+	border:2px solid var(--px-outline);
+	border-radius:0;
+	background-color:var(--px-fill);
+	box-shadow:var(--px-bevel);
+	clip-path:var(--px-notch);
+}
+
+body .page__right-rail .right-rail-wrapper .wds-widget-frame,
+body .page__right-rail .rail-module:not(#WikiaAdInContentPlaceHolder):not(.recent-images-module),
+body .page__right-rail .AchievementsModule,
+body .page__right-rail .content-review__widget {
+	padding:14px 16px 16px;
+}
+
+body .page__right-rail .right-rail-wrapper .recent-images-module {
+	padding:0;
+	border:0;
+}
+
+body .page__right-rail .auth-right-rail .wds-button,
+body .page__right-rail .auth-right-rail iframe,
+body .page__right-rail .card-image,
+body .page__right-rail .card-image img {
+	border-radius:0;
+}
+
+/* === Расстояния === */
+body .page__right-rail .right-rail-wrapper .auth-right-rail,
+body .page__right-rail .rail-module:not(#WikiaAdInContentPlaceHolder),
+body .page__right-rail .AchievementsModule,
+body .page__right-rail .content-review__widget {
+	margin:0 0 16px;
+}
+
+body .page__right-rail .right-rail-wrapper .recent-images-module .wds-widget-frame {
+	margin:0;
+}
+
+/* === Заголовки === */
+.right-rail-wrapper .wds-widget-frame__title,
+body .rail-module h2:not(.wds-widget-frame__title):not(.widget-frame__title),
+body .AchievementsModule h2,
+.content-review__widget__title {
+	color:var(--px-red-text);
+	font-family:var(--px-pixel);
+	font-size:18px;
+	font-weight:400;
+	letter-spacing:0;
+	text-transform:none;
+}
+
+body .page__right-rail .recent-images-module .wds-widget-frame__title {
+	flex:0 1 auto;
+	align-self:flex-start;
+	background-image:linear-gradient(to top,rgba(var(--theme-link-color--rgb),0.1) 54%,transparent 54%);
+	line-height:1.25;
+}
+
+/* == Профили участников == */
+/* === Шапка === */
+#userProfileApp .user-identity-box__info {
+	min-width:0;
+}
+
+body.skin-fandomdesktop #userProfileApp .user-identity-header {
+	border-bottom:3px solid var(--px-flame);
+	background:var(--px-red);
+}
+
+#userProfileApp .user-identity-header :is(h1,h2) {
+	font-family:var(--px-pixel);
+	font-weight:400;
+	letter-spacing:0;
+	text-shadow:2px 2px 0 rgba(0,0,0,0.35);
+}
+
+/* === Аватар === */
+#userProfileApp .user-identity-avatar__image {
+	border-color:var(--px-red) !important;
+}
+
+/* === Кнопки шапки === */
+body.skin-fandomdesktop #userProfileApp .user-identity-header__actions .wds-button,
+body.skin-fandomdesktop #userProfileApp .user-identity-header__actions .wds-button:is(:hover,:focus-visible) {
+	color:var(--theme-accent-label-color);
+}
+
+body.skin-fandomdesktop #userProfileApp .user-identity-header__actions .wds-button svg {
+	fill:currentColor;
+}
+
+/* == Служебная:Сообщество == */
+/* === Шапка === */
+body.mw-special-Community .community-page-header {
+	height:auto;
+	padding:28px 24px 26px;
+	border:2px solid #000;
+	border-radius:0;
+	background-color:var(--px-gui);
+	box-shadow:var(--px-gui-bevel);
+	clip-path:var(--px-notch);
+}
+
+body.mw-special-Community .community-page-header::before {
+	content:none;
+}
+
+body.mw-special-Community .community-page-header-content {
+	padding:0;
+}
+
+body.mw-special-Community .community-page-header-welcome-message {
+	color:var(--px-red-text);
+	font-family:var(--px-pixel);
+	font-size:40px;
+	font-weight:400;
+	line-height:1.1;
+	text-shadow:3px 3px 0 rgba(var(--px-red--rgb),0.25);
+}
+
+body.mw-special-Community .community-page-subheader-welcome-message {
+	margin-top:10px;
+	color:var(--px-ink);
+	font-size:16px;
+	line-height:1.5;
+}
+
+/* === Карточки «Начните здесь» === */
+body.mw-special-Community .community-page-cards-module-header {
+	color:var(--px-red-text);
+	font-family:var(--px-pixel);
+	font-size:24px;
+	font-weight:400;
+}
+
+body.mw-special-Community .community-page-card-module {
+	border:2px solid var(--px-outline);
+	border-radius:0;
+	background-color:var(--px-fill);
+	box-shadow:var(--px-bevel);
+	clip-path:var(--px-notch);
+}
+
+body.mw-special-Community .community-page-card-module .community-page-card-module-header {
+	gap:12px;
+	border-bottom:3px solid var(--px-flame);
+	background-color:var(--px-red);
+	color:var(--px-white);
+	font-family:var(--px-pixel);
+	line-height:1.15;
+	text-shadow:2px 2px 0 rgba(0,0,0,0.35);
+}
+
+body.mw-special-Community .community-page-card-module .community-page-card-module-header span {
+	max-width:none;
+	font-size:18px;
+	font-weight:400;
+	letter-spacing:0;
+	text-transform:none;
+}
+
+body.mw-special-Community .community-page-card-module .community-page-card-module-header-icon {
+	flex:none;
+	margin:0;
+	border-radius:0;
+	background-color:var(--px-slot);
+	box-shadow:var(--px-slot-bevel);
+	color:var(--px-white);
+}
+
+body.mw-special-Community .community-page-card-module .community-page-card-module-header-icon svg {
+	fill:var(--px-white);
+}
+
+/* === Модули справа === */
+body.mw-special-Community .community-page-module-box {
+	padding:0 16px 16px;
+	border:2px solid var(--px-outline);
+	border-radius:0;
+	background-color:var(--px-fill);
+	box-shadow:var(--px-bevel);
+	clip-path:var(--px-notch);
+}
+
+body.mw-special-Community .community-page-module-section-title {
+	margin:0 -16px 16px;
+	padding:9px 16px 8px;
+	border-bottom:3px solid var(--px-flame);
+	background-color:var(--px-red);
+	line-height:1.25;
+}
+
+body.mw-special-Community .community-page-module-section-title mark {
+	padding:0;
+	background-color:transparent;
+	color:var(--px-white);
+	font-family:var(--px-pixel);
+	font-size:18px;
+	font-weight:400;
+	text-shadow:2px 2px 0 rgba(0,0,0,0.35);
+}
+
+body.mw-special-Community .community-page-rail .wds-avatar {
+	padding:3px;
+	border-radius:0;
+	background-color:var(--px-slot);
+	box-shadow:var(--px-slot-bevel);
+}
+
+body.mw-special-Community .community-page-rail .wds-avatar__image,
+body.mw-special-Community .community-page-rail .wds-avatar a > svg {
+	border-radius:0;
+}
+
+body.mw-special-Community .community-page-contributors-list-item-order-value {
+	min-width:2ch;
+	color:var(--px-muted);
+	font-family:var(--px-pixel);
+	font-size:16px;
+}
+
+/* === Кнопки === */
+body.mw-special-Community .community-page-card-module-full-list-link.wds-button,
+body.mw-special-Community .community-page-rail-button.wds-button {
+	height:auto;
+	min-height:36px;
+	padding:6px 12px 7px;
+	border:2px solid #000;
+	border-radius:0;
+	background-color:var(--px-button);
+	box-shadow:var(--px-button-bevel);
+	color:var(--px-white);
+	font-family:var(--px-pixel);
+	font-size:16px;
+	font-weight:400;
+	letter-spacing:0;
+	line-height:1.2;
+	text-shadow:2px 2px 0 #3f3f3f;
+	text-transform:none;
+}
+
+body.mw-special-Community .community-page-card-module-full-list-link.wds-button:hover,
+body.mw-special-Community .community-page-card-module-full-list-link.wds-button:focus-visible,
+body.mw-special-Community .community-page-rail-button.wds-button:hover,
+body.mw-special-Community .community-page-rail-button.wds-button:focus-visible {
+	border-color:var(--px-white);
+	background-color:var(--px-button);
+	color:var(--px-white);
+}
+
+/* === Узкие экраны === */
+@media screen and (max-width:599px) {
+	body.mw-special-Community .community-page-header {
+		margin-right:0;
+		margin-left:0;
+		padding:20px 16px;
+	}
+
+	body.mw-special-Community .community-page-header-welcome-message {
+		font-size:28px;
+	}
+
+	body.mw-special-Community .community-page-cards-module .community-page-card-module,
+	body.mw-special-Community .community-page-rail .community-page-module-box {
+		width:100%;
+	}
+}
+
+/* == Страницы категорий == */
+/* === Заголовки === */
+#content .category-page__trending-pages-header,
+#content .category-page__total-number {
+	color:var(--px-red-text);
+	font-family:var(--px-pixel);
+	font-weight:400;
+	letter-spacing:0;
+}
+
+#content .category-page__trending-pages-header {
+	font-size:22px;
+}
+
+#content .category-page__total-number {
+	font-size:18px;
+}
+
+/* === Популярные страницы === */
+#content .category-page__trending-page-thumbnail {
+	border:0;
+	border-radius:0;
+	background-color:var(--px-slot);
+	box-shadow:var(--px-slot-bevel);
+	object-fit:contain;
+}
+
+#content .category-page__trending-page a:hover .category-page__trending-page-thumbnail,
+#content .category-page__trending-page a:focus-visible .category-page__trending-page-thumbnail {
+	outline:2px solid #000;
+	box-shadow:var(--px-slot-bevel),0 0 0 4px #fff;
+}
+
+#content .category-page__trending-page-title {
+	margin-top:6px;
+	font-weight:500;
+}
+
+/* === Алфавит === */
+#content .category-page__alphabet-shortcuts {
+	display:flex;
+	flex-wrap:wrap;
+	justify-content:center;
+	gap:4px;
+}
+
+#content .category-page__alphabet-shortcut {
+	display:block;
+	margin:0;
+	text-transform:none;
+}
+
+#content .category-page__alphabet-shortcut::after {
+	content:none;
+}
+
+#content .category-page__alphabet-shortcut a {
+	display:block;
+	min-width:30px;
+	margin:0;
+	padding:4px 6px 5px;
+	border:2px solid #000;
+	background-color:var(--px-button);
+	box-shadow:var(--px-button-bevel);
+	color:var(--px-white);
+	font-family:var(--px-pixel);
+	font-size:16px;
+	font-weight:400;
+	line-height:1.2;
+	text-align:center;
+	text-shadow:2px 2px 0 #3f3f3f;
+}
+
+#content .category-page__alphabet-shortcut a:hover,
+#content .category-page__alphabet-shortcut a:focus-visible {
+	border-color:var(--px-white);
+	outline:0;
+	text-decoration:none;
+}
+
+#content .category-page__alphabet-shortcut.is-active a {
+	border-color:var(--px-white);
+	background-color:var(--px-red);
+	color:var(--px-white);
+}
+
+/* === Список === */
+#content .category-page__first-char {
+	padding:5px 10px 4px;
+	border-bottom:3px solid var(--px-flame);
+	background-color:var(--px-red);
+	color:var(--px-white);
+	font-family:var(--px-pixel);
+	font-size:18px;
+	font-weight:400;
+	line-height:1.25;
+	text-shadow:2px 2px 0 rgba(0,0,0,0.35);
+}
+
+#content .category-page__members-for-char {
+	margin-left:0;
+}
+
+#content .category-page__member-left {
+	display:grid;
+	flex:none;
+	place-items:center;
+	width:40px;
+	height:40px;
+	margin-right:10px;
+	background-color:var(--px-slot);
+	box-shadow:var(--px-slot-bevel);
+}
+
+#content .category-page__member-thumbnail {
+	width:32px;
+	height:32px;
+	border-radius:0;
+	object-fit:contain;
+}
+
+#content .category-page__member-link {
+	font-weight:500;
+}
+
+/* === Кнопки страниц === */
+#content .category-page__pagination .wds-button {
+	border:2px solid #000;
+	border-radius:0;
+	background-color:var(--px-button);
+	box-shadow:var(--px-button-bevel);
+	color:var(--px-white);
+	font-family:var(--px-pixel);
+	font-size:16px;
+	font-weight:400;
+	letter-spacing:0;
+	text-shadow:2px 2px 0 #3f3f3f;
+	text-transform:none;
+}
+
+#content .category-page__pagination .wds-button:hover,
+#content .category-page__pagination .wds-button:focus-visible {
+	border-color:var(--px-white);
+	background-color:var(--px-button);
+	color:var(--px-white);
+}
+
+#content .category-page__pagination .wds-button svg {
+	fill:currentColor;
+}
