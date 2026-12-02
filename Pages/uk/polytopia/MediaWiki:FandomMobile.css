@@ -1,0 +1,225 @@
+@import url("//polytopia.fandom.com/uk/load.php?mode=articles&articles=MediaWiki:Templates.css&only=styles");
+
+.mobile-main-page .mw-parser-output h2 {
+	background-color:var(--theme-accent-color);
+	border-radius:3px;
+	color:var(--theme-accent-label-color);
+	font-size:20px;
+	margin:24px 0 12px;
+	padding:6px 12px;
+	text-align:center;
+}
+
+.mobile-main-page .mw-parser-output h2:first-child {
+	margin-top:0;
+}
+
+.article-card .article-media-thumbnail,
+.mainpage-chat .article-media-thumbnail {
+	background:none;
+	margin:0;
+	width:auto;
+}
+
+.article-card figcaption,
+.mainpage-chat figcaption {
+	display:none;
+}
+
+.article-card .article-media-thumbnail a {
+	display:block;
+}
+
+.article-card .article-media-thumbnail img {
+	height:88px;
+	object-fit:contain;
+	width:100%;
+}
+
+.mainpage-wiki-cards {
+	gap:8px;
+	padding:0;
+}
+
+.mainpage-wiki-cards .article-card {
+	height:auto;
+	min-height:132px;
+	text-align:center;
+}
+
+.mainpage-chats {
+	display:flex;
+	gap:12px;
+	margin:16px 0 0;
+}
+
+.mainpage-chat {
+	display:flex;
+	flex:1 1 0;
+	flex-direction:column;
+	align-items:center;
+	min-width:0;
+}
+
+.mainpage-chat .article-media-thumbnail img {
+	border:0;
+	display:block;
+	height:80px;
+	width:80px;
+}
+
+.mainpage-chat .button-container {
+	align-self:stretch;
+}
+
+.mainpage-chat .button {
+	width:auto;
+	margin:12px 0 0;
+}
+
+.mainpage-chat .button a {
+	display:block;
+}
+
+.mainpage-chats-official {
+	margin:16px 0 0.5em;
+}
+
+.mainpage-chats-official p {
+	margin:0;
+}
+
+.mainpage-partners {
+	display:flex;
+	flex-direction:column;
+	align-items:center;
+	margin:12px 0 1.5em;
+	padding-top:16px;
+	border-top:1px solid var(--theme-border-color);
+}
+
+.mainpage-partners img {
+	display:block;
+	width:120px;
+	height:auto;
+}
+
+.mainpage-partners > .button-container,
+.mainpage-partners-buttons {
+	align-self:stretch;
+}
+
+.mainpage-partners .button {
+	width:auto;
+	margin:12px 0 0;
+}
+
+.mainpage-partners .button a {
+	display:block;
+}
+
+.mainpage-partners-buttons {
+	display:flex;
+	gap:12px;
+}
+
+.mainpage-partners-buttons .button-container {
+	flex:1 1 0;
+	min-width:0;
+}
+
+.mainpage-l10n {
+	display:flex;
+	justify-content:center;
+	margin-bottom:1.5em;
+}
+
+.mainpage-ukrportal {
+	display:flow-root;
+}
+
+.mainpage-ukrportal .ukrportal {
+	background:none !important;
+	border-radius:0 !important;
+}
+
+.mainpage-ukrportal .ukrportal > div:first-child {
+	padding:12px 0 0 !important;
+}
+
+.mainpage-ukrportal .ukrportal > div:first-child > div:first-child {
+	gap:12px;
+}
+
+.mainpage-ukrportal .ukrportal > div:first-child > div:first-child h3 {
+	display:none;
+}
+
+.mainpage-ukrportal .ukrportal > div:first-child > div:last-child {
+	padding-top:12px;
+	border-top:1px solid var(--theme-border-color);
+}
+
+.mainpage-ukrportal .ukrportal h3 {
+	margin:0 0 .25em !important;
+	font-size:16px;
+}
+
+.mainpage-ukrportal .ukrportal > div:last-child {
+	display:flex !important;
+	flex-wrap:wrap;
+	justify-content:center;
+	margin:6px 0 0.5em;
+	background:none !important;
+	border:none !important;
+}
+
+.mainpage-ukrportal .ukrportal > div:last-child > .wds-button {
+	width:max-content !important;
+	margin:6px 6px 0;
+	padding:0 0.5em !important;
+	border:2px solid var(--theme-accent-color) !important;
+	border-radius:3px !important;
+	background:none;
+	font-size:inherit !important;
+	font-weight:bold !important;
+	letter-spacing:normal !important;
+	line-height:inherit;
+	text-transform:none;
+}
+
+.mainpage-ukrportal .ukrportal > div:last-child > .wds-button a {
+	color:var(--theme-link-color);
+}
+
+.mainpage-links {
+	display:flex;
+	flex-wrap:wrap;
+	justify-content:center;
+	margin-bottom:0.5em;
+}
+
+.button a {
+	display:block;
+	padding:6px 0;
+}
+
+.theme-fandommobile-dark .light-mode-only {
+	display:none;
+}
+
+.theme-fandommobile-dark .dark-mode-only {
+	display:inline;
+}
+
+.mw-parser-output pre {
+	border:0;
+	border-radius:5px;
+	white-space:pre-wrap;
+	word-break:break-all;
+}
+
+a[href$="/wiki/%D0%9A%D0%BE%D1%80%D0%B8%D1%81%D1%82%D1%83%D0%B2%D0%B0%D1%87:HIHRAIM"] {
+	color:#9370DB !important;
+	font-weight:bold !important;
+}
