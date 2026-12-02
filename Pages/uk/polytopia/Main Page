@@ -1,0 +1,65 @@
+<mainpage-leftcolumn-start />
+== <big>Ласкаво просимо</big> ==
+Ласкаво просимо на вікі про гру '''The Battle of Polytopia'''. Це вільна енциклопедія, яку може редагувати кожен. Вона містить [[Special:LongPages|{{NUMBEROFARTICLES}} {{PLURAL:{{NUMBEROFARTICLES}}|статтю|статті|статей}}]], [[Special:NewFiles|{{NUMBEROFFILES}} {{PLURAL:{{NUMBEROFFILES}}|файл|файли|файлів}}]] і [https://polytopia.fandom.com/uk/f форум]. Редактори мають дотримуватися [[Вікі Polytopia:Правила|правил вікі]] та [[Вікі Polytopia:Довідка з оформлення|оформлення статей]]. Якщо ви не знайомі з використанням вікі, ознайомтеся з [[Help:Функції вікі|функціями Фандому]].
+
+[[File:Sample Screenshot.jpg|thumb|270px]]
+[https://polytopia.io/ '''The Battle of Polytopia'''] — відзначена нагородами покрокова стратегія про розбудову цивілізації та битви. У неї грають мільйони гравців, і вона є однією з найпопулярніших мобільних стратегій. Гравці очолюють одне з шістнадцяти [[Племена|племен]], досліджують [[Генерація карти|квадратний світ]], будують [[міста]], розвивають [[технології]] та [[Бій|ведуть війну]] з іншими гравцями, щоб узяти під контроль міфічну землю «Політопії». Гра доступна в [https://apps.apple.com/se/app/the-battle-of-polytopia/id1006393168 App Store], [https://play.google.com/store/apps/details?id=air.com.midjiwan.polytopia Google Play], [https://store.steampowered.com/app/874390/The_Battle_of_Polytopia/ Steam], [https://www.nintendo.com/us/store/products/the-battle-of-polytopia-switch/ Nintendo Switch] і [https://www.youtube.com/watch?v=bDiwUsY5VXM автомобілях Tesla].
+
+== Зміст вікі ==
+<div class="mainpage-wiki-cards">
+{{Card|image=Tribe head.png|link=Племена}}
+{{Card|image=Battleship_neutral.png|link=Юніти}}
+{{Card|image=Sawmill_level_3.webp|link=Споруди}}
+{{Card|image=Huntingtech.jpeg|link=Технології}}
+{{Card|image=Star.png|link=Режими гри}}
+{{Card|image=SwordsmanIcon.png|link=Бій}}
+{{Card|image=Imperius mountain.png|link=Місцевість}}
+{{Card|image=Stone of Time Updated.png|link=Історія оновлень}}
+</div>
+
+<div class="mainpage-ukrportal-box">
+== Українські вікі-проєкти порталу «Ігри» ==
+<div class="mainpage-ukrportal">{{w:Український портал/Ігри}}</div>
+</div>
+<mainpage-endcolumn />
+<mainpage-rightcolumn-start />
+<div class="mainpage-chats-box">
+== Офіційний Discord ==
+<div class="mainpage-chats">
+<div class="mainpage-chat">[[Файл:Логотип Discord.png|80px|link=https://discord.gg/polytopia|Discord]]{{Button|https://discord.gg/polytopia|Discord}}</div>
+</div>
+<div class="mainpage-chats-official">
+Приєднуйтеся до офіційного Discord-сервера '''The Battle of Polytopia''', щоб брати участь у турнірах, художніх конкурсах, ігрових вечорах і багато чому іншому!
+</div>
+</div>
+
+<div class="mainpage-l10n-box">
+== Українська локалізація ==
+Українську мову до гри можна додати неофіційним модом локалізації. Він працює в комп'ютерній версії для Windows через завантажувач модів [[PolyMod]]: встановіть PolyMod, покладіть мод у папку <code>Mods</code> у кореневій папці гри й виберіть «Українська» в налаштуваннях мови.
+<div class="mainpage-l10n">{{Button|https://github.com/johnklipi/UkranianPolytopiaMod|Завантажити мод}}</div>
+</div>
+
+== Офіційні сторінки ==
+<div class="mainpage-links">
+{{Button|https://polytopia.io/|Official Website}}
+{{Button|https://apps.apple.com/app/the-battle-of-polytopia/id1006393168|App Store}}
+{{Button|link = https://play.google.com/store/apps/details?id=air.com.midjiwan.polytopia|text = Google Play}}
+{{Button|https://steam.midjiwan.com/|Steam}}
+</div>
+
+<div class="mainpage-links">
+{{Button|https://discord.com/invite/polytopia|Discord}}
+{{Button|https://www.facebook.com/polytopia/|Facebook}}
+{{Button|https://www.instagram.com/midjiwan/|Instagram}}
+{{Button|https://www.reddit.com/r/Polytopia/|Reddit}}
+{{Button|https://twitter.com/Midjiwan|Twitter}}
+{{Button|https://www.youtube.com/@Midjiwan|YouTube}}
+</div>
+
+<div class="mainpage-partners-box">
+== Партнерство ==
+Ви адміністратор схожого за тематикою вікіпроєкту й хочете укласти з нами партнерство? Звертайтеся до [[Message Wall:HIHRAIM|адміністратора]]!
+<div class="mainpage-partners plainlinks">[https://confederation.fandom.com/ru/wiki/Confederation_Ukrainian https://static.wikia.nocookie.net/uoiw/images/e/e6/Site-logo.png/revision/latest?cb=20230804170504&path-prefix=ru]{{Button|https://confederation.fandom.com/ru/wiki/Confederation_Ukrainian|Конфедерація}}<div class="mainpage-partners-buttons">{{Button|https://discord.gg/5XSGrEHpTT|Discord}}{{Button|https://t.me/slavconfederation|Telegram}}</div></div>
+</div>
+<mainpage-endcolumn />
+__NOTOC____NOEDITSECTION__[[Категорія:Огляд]][[en:]][[ru:]][[zh:]]
