@@ -1,0 +1,459 @@
+/* == Шаблоны == */
+/* === Инфобоксы === */
+.page-content .portable-infobox.pi-theme-wikia {
+	border:2px solid var(--px-outline);
+	border-radius:0;
+	background-color:var(--px-fill);
+	box-shadow:var(--px-bevel);
+	clip-path:var(--px-notch);
+}
+
+/* ==== Заголовок ==== */
+.page-content .portable-infobox .pi-title {
+	padding:10px 14px 9px;
+	border-bottom:3px solid var(--px-flame);
+	background-color:var(--px-red);
+	color:var(--px-white);
+	font-family:var(--px-pixel);
+	font-size:20px;
+	font-weight:400;
+	line-height:1.25;
+	text-align:left;
+	text-shadow:2px 2px 0 rgba(0,0,0,0.35);
+}
+
+/* ==== Шапки групп ==== */
+.page-content .portable-infobox .pi-header {
+	padding:6px 14px;
+	background-color:var(--px-gui);
+	box-shadow:var(--px-gui-bevel);
+	color:var(--px-ink);
+	font-family:var(--px-pixel);
+	font-size:16px;
+	font-weight:400;
+	text-align:left;
+}
+
+/* ==== Строки ==== */
+.page-content .portable-infobox .pi-border-color {
+	border-color:var(--px-line);
+}
+
+.page-content .portable-infobox .pi-data {
+	padding:7px 14px;
+}
+
+.page-content .portable-infobox .pi-data-label {
+	flex-basis:42%;
+	color:var(--px-muted);
+	font-size:14px;
+	font-weight:500;
+	line-height:1.4;
+}
+
+.page-content .portable-infobox .pi-data-value {
+	font-size:14px;
+	line-height:1.45;
+}
+
+/* ==== Изображения ==== */
+.page-content .portable-infobox .pi-image,
+.page-content .portable-infobox .pi-image-collection .wds-tab__content {
+	background-color:var(--px-surface);
+}
+
+.page-content .portable-infobox .pi-caption {
+	color:var(--px-muted);
+	font-size:13px;
+}
+
+/* ==== Вкладки изображений ==== */
+.page-content .portable-infobox .pi-image-collection .wds-tabs__wrapper {
+	padding:0 8px;
+	border-bottom:2px solid var(--px-line);
+	background-color:var(--px-fill);
+}
+
+.page-content .portable-infobox .pi-image-collection .wds-tabs__tab {
+	margin:0 0 -2px;
+	padding:8px 8px 6px;
+	border-bottom:3px solid transparent;
+	color:var(--px-muted);
+	font-size:13px;
+	font-weight:500;
+	line-height:1.3;
+}
+
+.page-content .portable-infobox .pi-image-collection .wds-tabs__tab:hover {
+	border-bottom-color:var(--px-line);
+	color:var(--px-text);
+}
+
+.page-content .portable-infobox .pi-image-collection .wds-tabs__tab.wds-is-current {
+	border-bottom-color:var(--px-red-text);
+	color:var(--px-red-text);
+}
+
+.page-content .portable-infobox .pi-image-collection .wds-tabs__tab-label {
+	padding:0;
+	color:inherit;
+	font-size:inherit;
+	font-weight:inherit;
+}
+
+.page-content .portable-infobox .pi-image-collection .wds-tabs__tab.wds-is-current .wds-tabs__tab-label::after {
+	display:none;
+}
+
+/* === Навбоксы === */
+/* ==== Рамка ==== */
+.page-content .pedia-nbox {
+	width:100%;
+	margin:8px 0 16px;
+	border:2px solid var(--px-outline);
+	border-collapse:separate;
+	border-spacing:0;
+	background-color:var(--px-fill);
+	box-shadow:var(--px-bevel);
+	clip-path:var(--px-notch);
+}
+
+/* ==== Заголовок ==== */
+.page-content .pedia-nbox .pedia-nbox__head {
+	position:relative;
+	padding:9px 44px 8px;
+	border-bottom:3px solid var(--px-flame);
+	background-color:var(--px-red);
+	color:var(--px-white);
+	font-family:var(--px-pixel);
+	font-size:18px;
+	font-weight:400;
+	line-height:1.3;
+	text-align:center;
+	text-shadow:2px 2px 0 rgba(0,0,0,0.35);
+}
+
+.page-content .pedia-nbox.mw-collapsed .pedia-nbox__head {
+	border-bottom:0;
+}
+
+.page-content .pedia-nbox .pedia-nbox__head a {
+	color:var(--px-white);
+}
+
+/* ==== Разделы и содержимое ==== */
+.page-content .pedia-nbox .pedia-nbox__label,
+.page-content .pedia-nbox .pedia-nbox__sub {
+	width:1%;
+	min-width:110px;
+	padding:7px 14px;
+	border-top:2px solid var(--px-fill);
+	color:var(--px-ink);
+	font-size:14px;
+	font-weight:500;
+	line-height:1.35;
+	text-align:right;
+	vertical-align:middle;
+}
+
+.page-content .pedia-nbox .pedia-nbox__label {
+	background-color:var(--px-gui);
+	box-shadow:var(--px-gui-bevel);
+}
+
+.page-content .pedia-nbox .pedia-nbox__sub {
+	border-left:2px solid var(--px-fill);
+	background-color:var(--px-surface);
+	color:var(--px-muted);
+}
+
+.page-content .pedia-nbox .pedia-nbox__items {
+	padding:7px 14px;
+	border-top:2px solid var(--px-line);
+	font-size:14px;
+	line-height:1.75;
+}
+
+.page-content .pedia-nbox .pedia-nbox__items p:last-child {
+	margin-bottom:0;
+}
+
+.page-content .pedia-nbox tr:nth-child(2) > td {
+	border-top:0;
+}
+
+/* ==== Ссылка на шаблон ==== */
+.page-content .pedia-nbox .pedia-nbox__src {
+	position:absolute;
+	top:50%;
+	left:12px;
+	line-height:1;
+	transform:translateY(-50%);
+}
+
+.page-content .pedia-nbox .pedia-nbox__src a,
+.page-content .pedia-nbox .pedia-nbox__src .mw-selflink {
+	color:var(--px-white);
+	font-size:18px;
+	opacity:0.75;
+}
+
+.page-content .pedia-nbox .pedia-nbox__src a:hover,
+.page-content .pedia-nbox .pedia-nbox__src a:focus-visible {
+	opacity:1;
+	text-decoration:none;
+}
+
+/* ==== Сворачивание ==== */
+.page-content .pedia-nbox .mw-collapsible-toggle {
+	float:none;
+	position:absolute;
+	top:50%;
+	right:12px;
+	padding:0;
+	border:0;
+	background:none;
+	color:var(--px-white);
+	line-height:1;
+	opacity:0.75;
+	transform:translateY(-50%);
+	cursor:pointer;
+}
+
+.page-content .pedia-nbox .mw-collapsible-toggle:hover,
+.page-content .pedia-nbox .mw-collapsible-toggle:focus-visible {
+	opacity:1;
+}
+
+.page-content .pedia-nbox .mw-collapsible-toggle .mw-collapsible-text {
+	display:none;
+}
+
+.page-content .pedia-nbox .mw-collapsible-toggle::before {
+	content:"\ea01";
+	color:inherit;
+	font-family:"Phosphor-Bold";
+	font-size:18px;
+	font-weight:400;
+}
+
+.page-content .pedia-nbox .mw-collapsible-toggle::after {
+	content:none;
+}
+
+.page-content .pedia-nbox .mw-collapsible-toggle-collapsed::before {
+	content:"\e9fe";
+}
+
+/* === Вкладки статей === */
+.page-content .tabber.wds-tabber > .wds-tabs__wrapper {
+	border-bottom:2px solid var(--px-line);
+}
+
+.page-content .tabber.wds-tabber > .wds-tabs__wrapper .wds-tabs__tab {
+	margin:0 0 -2px;
+	padding:8px 14px 6px;
+	border-bottom:3px solid transparent;
+	color:var(--px-muted);
+	font-weight:500;
+}
+
+.page-content .tabber.wds-tabber > .wds-tabs__wrapper .wds-tabs__tab:hover {
+	border-bottom-color:var(--px-line);
+	color:var(--px-text);
+}
+
+.page-content .tabber.wds-tabber > .wds-tabs__wrapper .wds-tabs__tab.wds-is-current {
+	border-bottom-color:var(--px-red-text);
+	color:var(--px-red-text);
+}
+
+.page-content .tabber.wds-tabber > .wds-tabs__wrapper .wds-tabs__tab-label {
+	padding:0;
+	color:inherit;
+	font-weight:inherit;
+}
+
+.page-content .tabber.wds-tabber > .wds-tabs__wrapper .wds-tabs__tab.wds-is-current .wds-tabs__tab-label::after {
+	display:none;
+}
+
+/* === Перевод вики и ошибки локализации === */
+.wiki-translation {
+	border-bottom:1px dotted currentColor;
+	cursor:help;
+}
+
+.loc-error {
+	text-decoration:underline dotted var(--theme-alert-color);
+	text-underline-offset:3px;
+	cursor:help;
+}
+
+/* === Крафт === */
+.craft-table td {
+	vertical-align:middle;
+}
+
+.craft-gui {
+	display:inline-block;
+	position:relative;
+	padding:7px 10px;
+	border:2px solid;
+	border-color:#dbdbdb #5b5b5b #5b5b5b #dbdbdb;
+	border-radius:4px;
+	background:#c6c6c6;
+	line-height:1;
+	white-space:nowrap;
+	text-align:left;
+}
+
+.craft-gui .mcui-input,
+.craft-gui .mcui-arrow,
+.craft-gui .mcui-output {
+	display:inline-block;
+	vertical-align:middle;
+}
+
+.craft-gui .mcui-row {
+	display:block;
+	height:36px;
+}
+
+.craft-gui .mcui-arrow {
+	width:32px;
+	height:26px;
+	margin:0 22px;
+	background:url(https://static.wikia.nocookie.net/minecraft_ru_gamepedia/images/8/86/Grid_layout_Arrow_%28small%29.png) no-repeat;
+}
+
+.craft-gui .mcui-shapeless {
+	position:absolute;
+	top:6px;
+	right:6px;
+	width:19px;
+	height:15px;
+	background:url(https://static.wikia.nocookie.net/minecraft_ru_gamepedia/images/a/a9/Grid_layout_Shapeless.png) no-repeat;
+	cursor:help;
+}
+
+.invslot {
+	display:inline-block;
+	position:relative;
+	width:32px;
+	height:32px;
+	border:2px solid;
+	border-color:#373737 #fff #fff #373737;
+	background:#8b8b8b;
+	vertical-align:bottom;
+}
+
+.invslot-large {
+	padding:8px;
+}
+
+.page-content .craft-gui .invslot {
+	box-sizing:content-box;
+}
+
+.invslot-item {
+	display:block;
+	position:relative;
+	width:32px;
+	height:32px;
+}
+
+.invslot-item img {
+	image-rendering:pixelated;
+}
+
+.invslot-item .inv-sprite {
+	display:inline-block;
+	width:32px;
+	height:32px;
+	background-image:url(https://static.wikia.nocookie.net/minecraft_ru_gamepedia/images/0/07/InvCSS.png);
+	background-repeat:no-repeat;
+	vertical-align:top;
+}
+
+.invslot-text {
+	display:flex;
+	align-items:center;
+	justify-content:center;
+	width:32px;
+	height:32px;
+	overflow:hidden;
+	font-size:9px;
+	line-height:1;
+	text-align:center;
+	white-space:normal;
+}
+
+.invslot-stacksize {
+	position:absolute;
+	right:-2px;
+	bottom:-2px;
+	color:#fff;
+	font-size:16px;
+	font-weight:bold;
+	text-shadow:2px 2px 0 #3f3f3f;
+}
+
+.pi-image-thumbnail,
+.pixel-art img {
+	image-rendering:pixelated;
+}
+
+/* === Лицензия файла === */
+.license-box {
+	padding:8px 12px;
+	border:1px solid var(--theme-border-color);
+	border-left:4px solid var(--px-red);
+	background:var(--theme-page-background-color--secondary);
+}
+
+/* === Калькулятор характеристик === */
+.stat-calc__controls {
+	display:flex;
+	flex-wrap:wrap;
+	gap:0.5rem 1.5rem;
+	margin-bottom:0.75rem;
+}
+
+.stat-calc__controls select,
+.stat-calc__controls input {
+	margin-left:0.25rem;
+}
+
+.stat-calc__table input {
+	width:4.5em;
+}
+
+.stat-calc__table td {
+	text-align:right;
+}
+
+.stat-calc__total {
+	font-weight:700;
+}
+
+.stat-calc__sum--over {
+	color:var(--theme-alert-color);
+}
+
+/* === Цитаты === */
+.page-content .pull-quote .pull-quote__source {
+	margin-top:0.5em;
+	color:var(--theme-page-text-mix-color);
+	font-size:0.875rem;
+	font-style:normal;
+	text-align:right;
+}
+
+.page-content .pull-quote .pull-quote__source cite {
+	font-style:normal;
+}
+
+.page-content .pull-quote .pull-quote__source cite::before {
+	content:"— ";
+}
