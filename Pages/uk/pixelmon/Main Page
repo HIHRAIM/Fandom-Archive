@@ -1,0 +1,120 @@
+<div class="px-main">
+<div class="px-hero">
+<div class="px-hero__top">
+<div class="px-hero__art">[[Файл:Pixelmon (значок, Minecraft 1.21.1).png|144px|link=Pixelmon|Pixelmon]]</div>
+<div class="px-hero__text">
+<div class="px-hero__title">Вікі Pixelmon</div>
+<div class="px-hero__lead">Енциклопедія моду [[Pixelmon]] для Minecraft. Статті про покемонів, прийоми, предмети й блоки зібрано з файлів трьох збірок моду.</div>
+<div class="px-stats"><span class="px-stat">[[Спеціальна:Усі сторінки|<span class="px-stat__num">{{NUMBEROFARTICLES}}</span> <span class="px-stat__label">{{PLURAL:{{NUMBEROFARTICLES:R}}|стаття|статті|статей}}</span>]]</span><span class="px-stat">[[Спеціальна:Нові файли|<span class="px-stat__num">{{NUMBEROFFILES}}</span> <span class="px-stat__label">{{PLURAL:{{NUMBEROFFILES:R}}|файл|файли|файлів}}</span>]]</span><span class="px-stat">[[Спеціальна:Нові редагування|<span class="px-stat__num">{{NUMBEROFEDITS}}</span> <span class="px-stat__label">{{PLURAL:{{NUMBEROFEDITS:R}}|редагування|редагування|редагувань}}</span>]]</span></div>
+</div>
+</div>
+<div class="px-hotbar" role="navigation" aria-label="Розділи вікі">
+<div class="px-slot"><span class="px-slot__cell"><span class="px-slot__icon">[[Файл:Покебол (предмет, Minecraft 1.21.1).png|40px|link=]]</span>{{#ifexpr:{{PAGESINCATEGORY:Покемони|pages|R}}>1|<span class="px-slot__count">{{PAGESINCATEGORY:Покемони|pages|R}}</span>}}</span><span class="px-slot__label">[[:Категорія:Покемони|Покемони]]</span></div>
+<div class="px-slot"><span class="px-slot__cell"><span class="px-slot__icon">[[Файл:HM03 Серф (hm3) (предмет).png|40px|link=]]</span>{{#ifexpr:{{#expr:{{PAGESINCATEGORY:Прийоми ??? типу|pages|R}} + {{PAGESINCATEGORY:Прийоми бойового типу|pages|R}} + {{PAGESINCATEGORY:Прийоми вогняного типу|pages|R}} + {{PAGESINCATEGORY:Прийоми водяного типу|pages|R}} + {{PAGESINCATEGORY:Прийоми драконового типу|pages|R}} + {{PAGESINCATEGORY:Прийоми електричного типу|pages|R}} + {{PAGESINCATEGORY:Прийоми звичайного типу|pages|R}} + {{PAGESINCATEGORY:Прийоми земляного типу|pages|R}} + {{PAGESINCATEGORY:Прийоми кам'яного типу|pages|R}} + {{PAGESINCATEGORY:Прийоми комахового типу|pages|R}} + {{PAGESINCATEGORY:Прийоми крижаного типу|pages|R}} + {{PAGESINCATEGORY:Прийоми отруйного типу|pages|R}} + {{PAGESINCATEGORY:Прийоми повітряного типу|pages|R}} + {{PAGESINCATEGORY:Прийоми примарного типу|pages|R}} + {{PAGESINCATEGORY:Прийоми психічного типу|pages|R}} + {{PAGESINCATEGORY:Прийоми сталевого типу|pages|R}} + {{PAGESINCATEGORY:Прийоми темного типу|pages|R}} + {{PAGESINCATEGORY:Прийоми трав'яного типу|pages|R}} + {{PAGESINCATEGORY:Прийоми чарівного типу|pages|R}}}}>1|<span class="px-slot__count">{{#expr:{{PAGESINCATEGORY:Прийоми ??? типу|pages|R}} + {{PAGESINCATEGORY:Прийоми бойового типу|pages|R}} + {{PAGESINCATEGORY:Прийоми вогняного типу|pages|R}} + {{PAGESINCATEGORY:Прийоми водяного типу|pages|R}} + {{PAGESINCATEGORY:Прийоми драконового типу|pages|R}} + {{PAGESINCATEGORY:Прийоми електричного типу|pages|R}} + {{PAGESINCATEGORY:Прийоми звичайного типу|pages|R}} + {{PAGESINCATEGORY:Прийоми земляного типу|pages|R}} + {{PAGESINCATEGORY:Прийоми кам'яного типу|pages|R}} + {{PAGESINCATEGORY:Прийоми комахового типу|pages|R}} + {{PAGESINCATEGORY:Прийоми крижаного типу|pages|R}} + {{PAGESINCATEGORY:Прийоми отруйного типу|pages|R}} + {{PAGESINCATEGORY:Прийоми повітряного типу|pages|R}} + {{PAGESINCATEGORY:Прийоми примарного типу|pages|R}} + {{PAGESINCATEGORY:Прийоми психічного типу|pages|R}} + {{PAGESINCATEGORY:Прийоми сталевого типу|pages|R}} + {{PAGESINCATEGORY:Прийоми темного типу|pages|R}} + {{PAGESINCATEGORY:Прийоми трав'яного типу|pages|R}} + {{PAGESINCATEGORY:Прийоми чарівного типу|pages|R}}}}</span>}}</span><span class="px-slot__label">[[:Категорія:Прийоми|Прийоми]]</span></div>
+<div class="px-slot"><span class="px-slot__cell"><span class="px-slot__icon">[[Файл:Капсула здатностей (предмет, Minecraft 1.16.5 і 1.21.1).png|40px|link=]]</span>{{#ifexpr:{{PAGESINCATEGORY:Здібності|pages|R}}>1|<span class="px-slot__count">{{PAGESINCATEGORY:Здібності|pages|R}}</span>}}</span><span class="px-slot__label">[[:Категорія:Здібності|Здібності]]</span></div>
+<div class="px-slot"><span class="px-slot__cell"><span class="px-slot__icon">[[Файл:Рідкісна цукерка (предмет, Minecraft 1.16.5 і 1.21.1).png|40px|link=]]</span>{{#ifexpr:{{#expr:{{PAGESINCATEGORY:TM і HM|pages|R}} + {{PAGESINCATEGORY:Інструменти й прилади|pages|R}} + {{PAGESINCATEGORY:Інші предмети та блоки|pages|R}} + {{PAGESINCATEGORY:Бойове приладдя|pages|R}} + {{PAGESINCATEGORY:Декоративні блоки|pages|R}} + {{PAGESINCATEGORY:Допоміжні предмети|pages|R}} + {{PAGESINCATEGORY:Значки стадіонів і символи|pages|R}} + {{PAGESINCATEGORY:Лікувальні та підсилювальні предмети|pages|R}} + {{PAGESINCATEGORY:Матеріали для крафту|pages|R}} + {{PAGESINCATEGORY:Покеболи та їхні деталі|pages|R}} + {{PAGESINCATEGORY:Предмети для завдань|pages|R}} + {{PAGESINCATEGORY:Предмети для тримання|pages|R}} + {{PAGESINCATEGORY:Природні матеріали й карі|pages|R}} + {{PAGESINCATEGORY:Скрині та покестопи|pages|R}} + {{PAGESINCATEGORY:Функціональні блоки|pages|R}}}}>1|<span class="px-slot__count">{{#expr:{{PAGESINCATEGORY:TM і HM|pages|R}} + {{PAGESINCATEGORY:Інструменти й прилади|pages|R}} + {{PAGESINCATEGORY:Інші предмети та блоки|pages|R}} + {{PAGESINCATEGORY:Бойове приладдя|pages|R}} + {{PAGESINCATEGORY:Декоративні блоки|pages|R}} + {{PAGESINCATEGORY:Допоміжні предмети|pages|R}} + {{PAGESINCATEGORY:Значки стадіонів і символи|pages|R}} + {{PAGESINCATEGORY:Лікувальні та підсилювальні предмети|pages|R}} + {{PAGESINCATEGORY:Матеріали для крафту|pages|R}} + {{PAGESINCATEGORY:Покеболи та їхні деталі|pages|R}} + {{PAGESINCATEGORY:Предмети для завдань|pages|R}} + {{PAGESINCATEGORY:Предмети для тримання|pages|R}} + {{PAGESINCATEGORY:Природні матеріали й карі|pages|R}} + {{PAGESINCATEGORY:Скрині та покестопи|pages|R}} + {{PAGESINCATEGORY:Функціональні блоки|pages|R}}}}</span>}}</span><span class="px-slot__label">[[:Категорія:Предмети|Предмети]]</span></div>
+<div class="px-slot"><span class="px-slot__cell"><span class="px-slot__icon">[[Файл:Червона лікувальня (блок).png|40px|link=]]</span>{{#ifexpr:{{#expr:{{PAGESINCATEGORY:Інструменти й прилади|pages|R}} + {{PAGESINCATEGORY:Інші предмети та блоки|pages|R}} + {{PAGESINCATEGORY:Блоки редстоуну|pages|R}} + {{PAGESINCATEGORY:Будівельні блоки|pages|R}} + {{PAGESINCATEGORY:Декоративні блоки|pages|R}} + {{PAGESINCATEGORY:Допоміжні предмети|pages|R}} + {{PAGESINCATEGORY:Кольорові блоки|pages|R}} + {{PAGESINCATEGORY:Матеріали для крафту|pages|R}} + {{PAGESINCATEGORY:Природні блоки|pages|R}} + {{PAGESINCATEGORY:Скрині та покестопи|pages|R}} + {{PAGESINCATEGORY:Функціональні блоки|pages|R}}}}>1|<span class="px-slot__count">{{#expr:{{PAGESINCATEGORY:Інструменти й прилади|pages|R}} + {{PAGESINCATEGORY:Інші предмети та блоки|pages|R}} + {{PAGESINCATEGORY:Блоки редстоуну|pages|R}} + {{PAGESINCATEGORY:Будівельні блоки|pages|R}} + {{PAGESINCATEGORY:Декоративні блоки|pages|R}} + {{PAGESINCATEGORY:Допоміжні предмети|pages|R}} + {{PAGESINCATEGORY:Кольорові блоки|pages|R}} + {{PAGESINCATEGORY:Матеріали для крафту|pages|R}} + {{PAGESINCATEGORY:Природні блоки|pages|R}} + {{PAGESINCATEGORY:Скрині та покестопи|pages|R}} + {{PAGESINCATEGORY:Функціональні блоки|pages|R}}}}</span>}}</span><span class="px-slot__label">[[:Категорія:Блоки|Блоки]]</span></div>
+<div class="px-slot"><span class="px-slot__cell"><span class="px-slot__icon">[[Файл:Книга Соні (предмет).png|40px|link=]]</span></span><span class="px-slot__label">[[Квести|Квести]]</span></div>
+<div class="px-slot"><span class="px-slot__cell"><span class="px-slot__icon">[[Файл:Покедекс (предмет, Minecraft 1.21.1).png|40px|link=]]</span></span><span class="px-slot__label">[[Дослідження|Дослідження]]</span></div>
+<div class="px-slot"><span class="px-slot__cell"><span class="px-slot__icon">[[Файл:Бейджик валуну (предмет, Minecraft 1.21.1).png|40px|link=]]</span></span><span class="px-slot__label">[[Досягнення|Досягнення]]</span></div>
+</div>
+</div>
+
+<div class="px-grid">
+<div class="px-col">
+<div class="px-window">
+<div class="px-window__title">Покемони за поколіннями</div>
+<div class="px-window__body px-gens">
+<div class="px-gen"><span class="px-gen__team">[[Файл:Бульбазавр (модель, Minecraft 1.21.1).png|64px|link=Бульбазавр|Бульбазавр]][[Файл:Чармандер (модель, Minecraft 1.21.1).png|64px|link=Чармандер|Чармандер]][[Файл:Сквіртл (модель, Minecraft 1.21.1).png|64px|link=Сквіртл|Сквіртл]]</span><span class="px-gen__name">[[Шаблон:Покемони першого покоління|Перше покоління]]</span><span class="px-gen__range">№ 1–151</span></div>
+<div class="px-gen"><span class="px-gen__team">[[Файл:Чікоріта (модель).png|64px|link=Чікоріта|Чікоріта]][[Файл:Сіндаквіл (модель).png|64px|link=Сіндаквіл|Сіндаквіл]][[Файл:Тотодайл (модель).png|64px|link=Тотодайл|Тотодайл]]</span><span class="px-gen__name">[[Шаблон:Покемони другого покоління|Друге покоління]]</span><span class="px-gen__range">№ 152–251</span></div>
+<div class="px-gen"><span class="px-gen__team">[[Файл:Трікко (модель).png|64px|link=Трікко|Трікко]][[Файл:Торчик (модель).png|64px|link=Торчик|Торчик]][[Файл:Мадкіп (модель).png|64px|link=Мадкіп|Мадкіп]]</span><span class="px-gen__name">[[Шаблон:Покемони третього покоління|Третє покоління]]</span><span class="px-gen__range">№ 252–386</span></div>
+<div class="px-gen"><span class="px-gen__team">[[Файл:Тартвіг (модель, Minecraft 1.21.1).png|64px|link=Тартвіг|Тартвіг]][[Файл:Чімчар (модель).png|64px|link=Чімчар|Чімчар]][[Файл:Піплап (модель).png|64px|link=Піплап|Піплап]]</span><span class="px-gen__name">[[Шаблон:Покемони четвертого покоління|Четверте покоління]]</span><span class="px-gen__range">№ 387–493</span></div>
+<div class="px-gen"><span class="px-gen__team">[[Файл:Снайві (модель).png|64px|link=Снайві|Снайві]][[Файл:Тепіг (модель).png|64px|link=Тепіг|Тепіг]][[Файл:Ошавотт (модель).png|64px|link=Ошавотт|Ошавотт]]</span><span class="px-gen__name">[[Шаблон:Покемони п’ятого покоління|П’яте покоління]]</span><span class="px-gen__range">№ 494–649</span></div>
+<div class="px-gen"><span class="px-gen__team">[[Файл:Чеспін (модель).png|64px|link=Чеспін|Чеспін]][[Файл:Феннекин (модель).png|64px|link=Феннекин|Феннекин]][[Файл:Фроакі (модель).png|64px|link=Фроакі|Фроакі]]</span><span class="px-gen__name">[[Шаблон:Покемони шостого покоління|Шосте покоління]]</span><span class="px-gen__range">№ 650–721</span></div>
+<div class="px-gen"><span class="px-gen__team">[[Файл:Роулет (модель).png|64px|link=Роулет|Роулет]][[Файл:Літтен (модель).png|64px|link=Літтен|Літтен]][[Файл:Поплайо (модель).png|64px|link=Поплайо|Поплайо]]</span><span class="px-gen__name">[[Шаблон:Покемони сьомого покоління|Сьоме покоління]]</span><span class="px-gen__range">№ 722–809</span></div>
+<div class="px-gen"><span class="px-gen__team">[[Файл:Грукі (модель).png|64px|link=Грукі|Грукі]][[Файл:Скорбанні (модель).png|64px|link=Скорбанні|Скорбанні]][[Файл:Соббл (модель).png|64px|link=Соббл|Соббл]]</span><span class="px-gen__name">[[Шаблон:Покемони восьмого покоління|Восьме покоління]]</span><span class="px-gen__range">№ 810–905</span></div>
+<div class="px-gen"><span class="px-gen__team">[[Файл:Спрігатіто (модель).png|64px|link=Спрігатіто|Спрігатіто]][[Файл:Фуекоко (модель).png|64px|link=Фуекоко|Фуекоко]][[Файл:Квакслі (модель).png|64px|link=Квакслі|Квакслі]]</span><span class="px-gen__name">[[Шаблон:Покемони дев’ятого покоління|Дев’яте покоління]]</span><span class="px-gen__range">№ 906–1025</span></div>
+<div class="px-gen"><span class="px-gen__team">[[Файл:Browt (модель).png|64px|link=Browt|Browt]][[Файл:Pombon (модель).png|64px|link=Pombon|Pombon]][[Файл:Gecqua (модель).png|64px|link=Gecqua|Gecqua]]</span><span class="px-gen__name">[[Шаблон:Покемони десятого покоління|Десяте покоління]]</span><span class="px-gen__range">№ 1026, 1029, 1032</span></div>
+</div>
+</div>
+<div class="px-window">
+<div class="px-window__title">[[:Категорія:Типи|Типи]]</div>
+<div class="px-window__body px-types">
+<div class="px-type px-type--normal px-type--light"><span class="px-type__icon">[[Файл:Звичайний тип (значок).png|20px|link=]]</span><span class="px-type__name">[[Звичайний тип|Звичайний]]</span></div>
+<div class="px-type px-type--fire"><span class="px-type__icon">[[Файл:Вогняний тип (значок).png|20px|link=]]</span><span class="px-type__name">[[Вогняний тип|Вогняний]]</span></div>
+<div class="px-type px-type--water"><span class="px-type__icon">[[Файл:Водяний тип (значок).png|20px|link=]]</span><span class="px-type__name">[[Водяний тип|Водяний]]</span></div>
+<div class="px-type px-type--electric px-type--light"><span class="px-type__icon">[[Файл:Електричний тип (значок).png|20px|link=]]</span><span class="px-type__name">[[Електричний тип|Електричний]]</span></div>
+<div class="px-type px-type--grass"><span class="px-type__icon">[[Файл:Трав'яний тип (значок).png|20px|link=]]</span><span class="px-type__name">[[Трав'яний тип|Трав'яний]]</span></div>
+<div class="px-type px-type--ice px-type--light"><span class="px-type__icon">[[Файл:Крижаний тип (значок).png|20px|link=]]</span><span class="px-type__name">[[Крижаний тип|Крижаний]]</span></div>
+<div class="px-type px-type--fighting"><span class="px-type__icon">[[Файл:Бойовий тип (значок).png|20px|link=]]</span><span class="px-type__name">[[Бойовий тип|Бойовий]]</span></div>
+<div class="px-type px-type--poison"><span class="px-type__icon">[[Файл:Отруйний тип (значок).png|20px|link=]]</span><span class="px-type__name">[[Отруйний тип|Отруйний]]</span></div>
+<div class="px-type px-type--ground"><span class="px-type__icon">[[Файл:Земляний тип (значок).png|20px|link=]]</span><span class="px-type__name">[[Земляний тип|Земляний]]</span></div>
+<div class="px-type px-type--flying px-type--light"><span class="px-type__icon">[[Файл:Повітряний тип (значок).png|20px|link=]]</span><span class="px-type__name">[[Повітряний тип|Повітряний]]</span></div>
+<div class="px-type px-type--psychic"><span class="px-type__icon">[[Файл:Психічний тип (значок).png|20px|link=]]</span><span class="px-type__name">[[Психічний тип|Психічний]]</span></div>
+<div class="px-type px-type--bug px-type--light"><span class="px-type__icon">[[Файл:Комаховий тип (значок).png|20px|link=]]</span><span class="px-type__name">[[Комаховий тип|Комаховий]]</span></div>
+<div class="px-type px-type--rock"><span class="px-type__icon">[[Файл:Кам'яний тип (значок).png|20px|link=]]</span><span class="px-type__name">[[Кам'яний тип|Кам'яний]]</span></div>
+<div class="px-type px-type--ghost"><span class="px-type__icon">[[Файл:Примарний тип (значок).png|20px|link=]]</span><span class="px-type__name">[[Примарний тип|Примарний]]</span></div>
+<div class="px-type px-type--dragon"><span class="px-type__icon">[[Файл:Драконовий тип (значок).png|20px|link=]]</span><span class="px-type__name">[[Драконовий тип|Драконовий]]</span></div>
+<div class="px-type px-type--dark"><span class="px-type__icon">[[Файл:Темний тип (значок).png|20px|link=]]</span><span class="px-type__name">[[Темний тип|Темний]]</span></div>
+<div class="px-type px-type--steel px-type--light"><span class="px-type__icon">[[Файл:Сталевий тип (значок).png|20px|link=]]</span><span class="px-type__name">[[Сталевий тип|Сталевий]]</span></div>
+<div class="px-type px-type--fairy"><span class="px-type__icon">[[Файл:Чарівний тип (значок).png|20px|link=]]</span><span class="px-type__name">[[Чарівний тип|Чарівний]]</span></div>
+<div class="px-type px-type--mystery"><span class="px-type__icon">[[Файл:Тип mystery (значок).png|20px|link=]]</span><span class="px-type__name">[[??? тип|???]]</span></div>
+</div>
+</div>
+<div class="px-window">
+<div class="px-window__title">Предмети й блоки</div>
+<div class="px-window__body px-cats">
+<div class="px-cat"><span class="px-cat__icon">[[Файл:HM01 Різак (hm1) (предмет).png|32px|link=]]</span><span class="px-cat__name">[[:Категорія:TM і HM|TM і HM]]</span><span class="px-cat__count">{{PAGESINCATEGORY:TM і HM|pages|R}}</span></div>
+<div class="px-cat"><span class="px-cat__icon">[[Файл:Редстоун (предмет, Minecraft).png|32px|link=]]</span><span class="px-cat__name">[[:Категорія:Блоки редстоуну|Блоки редстоуну]]</span><span class="px-cat__count">{{PAGESINCATEGORY:Блоки редстоуну|pages|R}}</span></div>
+<div class="px-cat"><span class="px-cat__icon">[[Файл:Ice Stone Chestplate (предмет).png|32px|link=]]</span><span class="px-cat__name">[[:Категорія:Бойове приладдя|Бойове приладдя]]</span><span class="px-cat__count">{{PAGESINCATEGORY:Бойове приладдя|pages|R}}</span></div>
+<div class="px-cat"><span class="px-cat__icon">[[Файл:Алюмінієвий блок (блок).png|32px|link=]]</span><span class="px-cat__name">[[:Категорія:Будівельні блоки|Будівельні блоки]]</span><span class="px-cat__count">{{PAGESINCATEGORY:Будівельні блоки|pages|R}}</span></div>
+<div class="px-cat"><span class="px-cat__icon">[[Файл:Великий телевізор (блок, Minecraft 1.16.5 і 1.21.1).png|32px|link=]]</span><span class="px-cat__name">[[:Категорія:Декоративні блоки|Декоративні блоки]]</span><span class="px-cat__count">{{PAGESINCATEGORY:Декоративні блоки|pages|R}}</span></div>
+<div class="px-cat"><span class="px-cat__icon">[[Файл:Білий рюкзак (предмет).png|32px|link=]]</span><span class="px-cat__name">[[:Категорія:Допоміжні предмети|Допоміжні предмети]]</span><span class="px-cat__count">{{PAGESINCATEGORY:Допоміжні предмети|pages|R}}</span></div>
+<div class="px-cat"><span class="px-cat__icon">[[Файл:Бейджик валуну (предмет, Minecraft 1.21.1).png|32px|link=]]</span><span class="px-cat__name">[[:Категорія:Значки стадіонів і символи|Значки стадіонів і символи]]</span><span class="px-cat__count">{{PAGESINCATEGORY:Значки стадіонів і символи|pages|R}}</span></div>
+<div class="px-cat"><span class="px-cat__icon">[[Файл:Ice Stone Pickaxe (предмет).png|32px|link=]]</span><span class="px-cat__name">[[:Категорія:Інструменти й прилади|Інструменти й прилади]]</span><span class="px-cat__count">{{PAGESINCATEGORY:Інструменти й прилади|pages|R}}</span></div>
+<div class="px-cat"><span class="px-cat__icon">[[Файл:Apicot Berry Tree (блок).png|32px|link=]]</span><span class="px-cat__name">[[:Категорія:Інші предмети та блоки|Інші предмети та блоки]]</span><span class="px-cat__count">{{PAGESINCATEGORY:Інші предмети та блоки|pages|R}}</span></div>
+<div class="px-cat"><span class="px-cat__icon">[[Файл:Білий диван (блок, Minecraft 1.16.5 і 1.21.1).png|32px|link=]]</span><span class="px-cat__name">[[:Категорія:Кольорові блоки|Кольорові блоки]]</span><span class="px-cat__count">{{PAGESINCATEGORY:Кольорові блоки|pages|R}}</span></div>
+<div class="px-cat"><span class="px-cat__icon">[[Файл:Еліксир (предмет, Minecraft 1.16.5 і 1.21.1).png|32px|link=]]</span><span class="px-cat__name">[[:Категорія:Лікувальні та підсилювальні предмети|Лікувальні та підсилювальні предмети]]</span><span class="px-cat__count">{{PAGESINCATEGORY:Лікувальні та підсилювальні предмети|pages|R}}</span></div>
+<div class="px-cat"><span class="px-cat__icon">[[Файл:Алюмінієва пластина (предмет, Minecraft 1.16.5 і 1.21.1).png|32px|link=]]</span><span class="px-cat__name">[[:Категорія:Матеріали для крафту|Матеріали для крафту]]</span><span class="px-cat__count">{{PAGESINCATEGORY:Матеріали для крафту|pages|R}}</span></div>
+<div class="px-cat"><span class="px-cat__icon">[[Файл:Бістбол (предмет, Minecraft 1.21.1).png|32px|link=]]</span><span class="px-cat__name">[[:Категорія:Покеболи та їхні деталі|Покеболи та їхні деталі]]</span><span class="px-cat__count">{{PAGESINCATEGORY:Покеболи та їхні деталі|pages|R}}</span></div>
+<div class="px-cat"><span class="px-cat__icon">[[Файл:Z-браслет (предмет).png|32px|link=]]</span><span class="px-cat__name">[[:Категорія:Предмети для завдань|Предмети для завдань]]</span><span class="px-cat__count">{{PAGESINCATEGORY:Предмети для завдань|pages|R}}</span></div>
+<div class="px-cat"><span class="px-cat__icon">[[Файл:Cornerstone Mask (предмет).png|32px|link=]]</span><span class="px-cat__name">[[:Категорія:Предмети для тримання|Предмети для тримання]]</span><span class="px-cat__count">{{PAGESINCATEGORY:Предмети для тримання|pages|R}}</span></div>
+<div class="px-cat"><span class="px-cat__icon">[[Файл:Deepslate Fossil (блок).png|32px|link=]]</span><span class="px-cat__name">[[:Категорія:Природні блоки|Природні блоки]]</span><span class="px-cat__count">{{PAGESINCATEGORY:Природні блоки|pages|R}}</span></div>
+<div class="px-cat"><span class="px-cat__icon">[[Файл:Fire Tera Shard (предмет).png|32px|link=]]</span><span class="px-cat__name">[[:Категорія:Природні матеріали й карі|Природні матеріали й карі]]</span><span class="px-cat__count">{{PAGESINCATEGORY:Природні матеріали й карі|pages|R}}</span></div>
+<div class="px-cat"><span class="px-cat__icon">[[Файл:Легендарна ПокеЗупинка (блок).png|32px|link=]]</span><span class="px-cat__name">[[:Категорія:Скрині та покестопи|Скрині та покестопи]]</span><span class="px-cat__count">{{PAGESINCATEGORY:Скрині та покестопи|pages|R}}</span></div>
+<div class="px-cat"><span class="px-cat__icon">[[Файл:Березова лавка (блок).png|32px|link=]]</span><span class="px-cat__name">[[:Категорія:Функціональні блоки|Функціональні блоки]]</span><span class="px-cat__count">{{PAGESINCATEGORY:Функціональні блоки|pages|R}}</span></div>
+</div>
+</div>
+</div>
+<div class="px-col">
+<div class="px-window">
+<div class="px-window__title">Чати нашої вікі</div>
+<div class="px-window__body px-chats">
+<div class="px-chat px-chat--discord"><span class="px-chat__icon"><span class="ph-bold ph-discord-logo"></span></span><span class="px-chat__name">[https://discord.gg/qFsSDYbMba Discord]</span></div>
+<div class="px-chat px-chat--telegram"><span class="px-chat__icon"><span class="ph-bold ph-telegram-logo"></span></span><span class="px-chat__name">[https://t.me/+5RxGMOjkwFc0ZTZi Telegram]</span></div>
+</div>
+</div>
+<div class="px-window">
+<div class="px-window__title">Адміністрація</div>
+<div class="px-window__body px-admins">
+<div class="px-admin"><span class="px-admin__avatar"><span class="UserAvatarFetch"><span class="avi-thisUsername">HIHRAIM</span><span class="avi-thisSize">48</span><span class="avi-thisLink">Стіна обговорення:HIHRAIM</span></span></span><span class="px-admin__body"><span class="px-admin__name">[[Стіна обговорення:HIHRAIM|HIHRAIM]]</span><span class="px-tags"><span class="px-tag">З усіх питань</span></span></span></div>
+</div>
+</div>
+<div class="px-window">
+<div class="px-window__title">Офіційні сторінки</div>
+<div class="px-window__body px-links">
+<div class="px-link"><span class="px-link__label">Сайт моду</span><span class="px-link__value">[https://pixelmonmod.com/ pixelmonmod.com]</span></div>
+<div class="px-link"><span class="px-link__label">Встановлення</span><span class="px-link__value">[https://pixelmonmod.com/downloads.php Завантажити Pixelmon]</span></div>
+<div class="px-link"><span class="px-link__label">Офіційна вікі (англ.)</span><span class="px-link__value">[https://pixelmonmod.com/wiki/ pixelmonmod.com/wiki]</span></div>
+<div class="px-link"><span class="px-link__label">Discord</span><span class="px-link__value">[https://discord.gg/pixelmon discord.gg/pixelmon]</span></div>
+</div>
+</div>
+<div class="px-csw"><div class="confederation">
+<div class="confederation-logo">https://static.wikia.nocookie.net/uoiw/images/4/4a/100x100_logo.png/revision/latest?cb=20230805203324&path-prefix=ru</div>
+<span class="confederation-header">Ця вікі входить до <span class="confederation-name">'''Конфедерації'''</span></span><br>[[w:c:ru.confederation|<span class="wds-button wds-is-secondary confe__button2">Докладніше</span>]]<br><span class="plainlinks">[https://discord.gg/5XSGrEHpTT <span class="wds-button confe__button">Discord</span>]</span> <span class="plainlinks">[https://t.me/slavconfederation <span class="wds-button confe__button">Telegram</span>]</span></div></div>
+</div>
+</div>
+</div>
+__NOTOC__
+[[Категорія:Вікі Pixelmon]]
+[[ru:Pixelmon Вики]]
