@@ -1,0 +1,153 @@
+/* == Импорты == */
+/* === Стили заглавной === */
+@import url("/ru/load.php?mode=articles&articles=MediaWiki:Mainpage.css&only=styles");
+
+/* == Оформление вики == */
+/* === Переменные === */
+body {
+	--hp-panel:#410c0c;
+	--hp-ticker:#68120b;
+	--hp-bar-from:#6f0e16;
+	--hp-bar-to:#bf281b;
+	--hp-bar:linear-gradient(90deg,var(--hp-bar-from),var(--hp-bar-to));
+	--hp-button:#7d1212;
+	--hp-button-hover:#9b1c19;
+	--hp-frame:#a45d51;
+	--hp-cream:#e7dcc0;
+	--hp-cream-hi:#e2d3b2;
+	--hp-cream-text:#f2e6d0;
+	--hp-ticker-text:#f6dea2;
+	--hp-ink:#411106;
+	--hp-font:"Rubik",sans-serif;
+	--hp-text:var(--theme-page-text-color);
+	--hp-muted:rgba(var(--theme-page-text-color--rgb),0.72);
+	--hp-line:rgba(var(--theme-page-text-color--rgb),0.2);
+}
+
+.theme-fandommobile-dark {
+	--hp-window:#2b0909;
+}
+
+.theme-fandommobile-light {
+	--hp-window:#f7f1e3;
+	--hp-line:rgba(var(--theme-page-text-color--rgb),0.22);
+}
+
+/* == Заглавная == */
+/* === Полная версия === */
+.mobile-main-page > .mobile-hidden {
+	display:block !important;
+}
+
+.mobile-main-page > .collapsible-section {
+	pointer-events:none;
+}
+
+.mobile-main-page > .collapsible-section .chevron-wrapper {
+	display:none;
+}
+
+/* === Картинки === */
+.hp-main figure {
+	margin:0;
+}
+
+.hp-main figure img {
+	border:0;
+	border-radius:0;
+}
+
+.hp-main figcaption {
+	display:none;
+}
+
+/* === Меню === */
+.hp-menu__item:has(> .new) {
+	display:none;
+}
+
+/* === Размеры === */
+.hp-ticker {
+	font-size:16px;
+	line-height:32px;
+}
+
+.hp-window__bar,
+.hp-title__bar {
+	padding:10px 14px;
+	font-size:18px;
+}
+
+.hp-intro__lead {
+	font-size:18px;
+	line-height:1.5;
+}
+
+.hp-menu__prompt,
+.hp-group__title {
+	font-size:20px;
+}
+
+.hp-menu__item > a {
+	padding:8px 14px 8px 34px;
+	font-size:20px;
+}
+
+.hp-menu__item--active > a::before,
+.hp-menu__item > a:hover::before,
+.hp-menu__item > a:focus-visible::before {
+	width:10px;
+	height:10px;
+	margin-top:-5px;
+}
+
+.hp-menu__note,
+.hp-title__footer,
+.hp-row__sub,
+.hp-link {
+	font-size:16px;
+}
+
+.hp-row__title {
+	font-size:18px;
+}
+
+.hp-chat__logo img {
+	width:96px;
+	height:96px;
+}
+
+.hp-chat__btn > a,
+.hp-csw .confederation .wds-button {
+	padding:9px 18px;
+	font-size:16px;
+}
+
+.hp-csw .confederation-header {
+	font-size:18px !important;
+}
+
+/* === Цели нажатия === */
+.hp-title__footer a {
+	display:inline-block;
+	padding:8px 0;
+}
+
+.hp-group__title a {
+	display:block;
+	padding:4px 0;
+	line-height:1.4;
+}
+
+.hp-row,
+.hp-admin,
+.hp-link {
+	position:relative;
+}
+
+.hp-row__title a::before,
+.hp-link__value a::before {
+	content:"";
+	position:absolute;
+	inset:0;
+}
