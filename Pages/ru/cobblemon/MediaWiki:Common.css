@@ -1,13 +1,4 @@
-/* == Плашки версий == */
-.version-plaque {
-	display:inline-block;
-	padding:2px 8px;
-	border:1px solid var(--theme-border-color);
-	border-radius:3px;
-	background:var(--theme-page-background-color--secondary);
-	font-size:12px;
-	line-height:18px;
-}
+@import url("https://unpkg.com/@phosphor-icons/web@2.0.3/src/bold/style.css");
 
 /* == Перевод вики и ошибки локализации == */
 .wiki-translation {
@@ -20,22 +11,193 @@
 	cursor:help;
 }
 
-/* == Сетка рецепта == */
-.recipe-grid td {
-	width:96px;
-	height:40px;
-	text-align:center;
-	font-size:12px;
-}
-.pi-image-thumbnail,
-.pixel-art img {
-	image-rendering:pixelated;
-}
-
 /* == Лицензия файла == */
 .license-box {
 	padding:8px 12px;
 	border:1px solid var(--theme-border-color);
 	border-left:4px solid var(--theme-accent-color);
 	background:var(--theme-page-background-color--secondary);
+}
+
+/* == Навбоксы == */
+/* === Рамка === */
+.page-content .pedia-nbox {
+	width:100%;
+	margin:1rem 0;
+	background-color:var(--theme-page-background-color);
+	border:1px solid var(--theme-border-color);
+	border-radius:16px;
+	border-collapse:separate;
+	border-spacing:0;
+	overflow:hidden;
+	box-shadow:0 1px 2px rgba(0,0,0,0.06);
+}
+
+.theme-fandomdesktop-light .page-content .pedia-nbox {
+	background-color:var(--theme-page-background-color--secondary);
+}
+
+/* === Заголовок === */
+.page-content .pedia-nbox .pedia-nbox__head {
+	padding:0.75rem 1.25rem;
+	background-color:var(--theme-accent-color);
+	color:var(--theme-accent-label-color);
+	font-size:1rem;
+	line-height:1.3;
+	font-weight:700;
+	text-align:center;
+}
+
+/* === Разделы и содержимое === */
+.page-content .pedia-nbox .pedia-nbox__label {
+	width:1%;
+	padding:0.5rem 1.25rem;
+	background-color:rgba(var(--theme-accent-color--rgb),0.14);
+	border-top:1px solid var(--theme-border-color);
+	color:var(--theme-page-text-color);
+	font-size:0.875rem;
+	line-height:1.35;
+	font-weight:700;
+	text-align:right;
+	white-space:nowrap;
+	vertical-align:middle;
+}
+
+.page-content .pedia-nbox .pedia-nbox__sub {
+	width:1%;
+	padding:0.5rem 1.25rem;
+	background-color:rgba(var(--theme-page-text-color--rgb),0.05);
+	border-top:1px solid var(--theme-border-color);
+	border-left:1px solid var(--theme-border-color);
+	color:rgba(var(--theme-page-text-color--rgb),0.74);
+	font-size:0.8125rem;
+	line-height:1.35;
+	text-align:right;
+	white-space:nowrap;
+	vertical-align:middle;
+}
+
+.page-content .pedia-nbox .pedia-nbox__items {
+	padding:0.5rem 1.25rem;
+	border-top:1px solid var(--theme-border-color);
+	border-left:1px solid var(--theme-border-color);
+	font-size:0.875rem;
+	line-height:1.7;
+}
+
+.page-content .pedia-nbox tr:first-child th {
+	position:relative;
+	border-radius:15px 15px 0 0;
+}
+
+.page-content .pedia-nbox tr:last-child td:first-child {
+	border-radius:0 0 0 15px;
+}
+
+.page-content .pedia-nbox tr:last-child td:last-child {
+	border-radius:0 0 15px 0;
+}
+
+/* === Ссылка на шаблон === */
+.page-content .pedia-nbox .pedia-nbox__src {
+	position:absolute;
+	top:0.75rem;
+	left:1.25rem;
+	line-height:1;
+}
+
+.page-content .pedia-nbox .pedia-nbox__src a {
+	color:var(--theme-accent-label-color) !important;
+	font-size:1rem;
+	opacity:0.7;
+}
+
+.page-content .pedia-nbox .pedia-nbox__src a:hover {
+	opacity:1;
+	text-decoration:none;
+}
+
+/* === Сворачивание === */
+.page-content .pedia-nbox .mw-collapsible-toggle {
+	float:none;
+	position:absolute;
+	top:0.75rem;
+	right:1.25rem;
+	padding:0;
+	background:none;
+	border:0;
+	color:var(--theme-accent-label-color);
+	line-height:1;
+	opacity:0.7;
+	cursor:pointer;
+}
+
+.page-content .pedia-nbox .mw-collapsible-toggle:hover {
+	opacity:1;
+}
+
+.page-content .pedia-nbox .mw-collapsible-toggle .mw-collapsible-text {
+	display:none;
+}
+
+.page-content .pedia-nbox .mw-collapsible-toggle::before {
+	content:"\ea01";
+	color:inherit;
+	font-family:"Phosphor-Bold";
+	font-size:1rem;
+	font-weight:400;
+}
+
+.page-content .pedia-nbox .mw-collapsible-toggle::after {
+	content:none;
+}
+
+.page-content .pedia-nbox .mw-collapsible-toggle-collapsed::before {
+	content:"\e9fe";
+}
+
+/* == Калькулятор характеристик == */
+.stat-calc__controls {
+	display:flex;
+	flex-wrap:wrap;
+	gap:0.5rem 1.5rem;
+	margin-bottom:0.75rem;
+}
+
+.stat-calc__controls select,
+.stat-calc__controls input {
+	margin-left:0.25rem;
+}
+
+.stat-calc__table input {
+	width:4.5em;
+}
+
+.stat-calc__table td {
+	text-align:right;
+}
+
+.stat-calc__total {
+	font-weight:700;
+}
+
+.stat-calc__sum--over {
+	color:var(--theme-alert-color);
+}
+
+/* == Цитаты == */
+.page-content .pull-quote .pull-quote__source {
+	margin-top:0.5em;
+	color:var(--theme-page-text-mix-color);
+	font-size:0.875rem;
+	font-style:normal;
+	text-align:right;
+}
+
+.page-content .pull-quote .pull-quote__source cite {
+	font-style:normal;
+}
+
+.page-content .pull-quote .pull-quote__source cite::before {
+	content:"— ";
 }
