@@ -11,6 +11,106 @@
 	cursor:help;
 }
 
+/* == Крафт == */
+.craft-table td {
+	vertical-align:middle;
+}
+.craft-gui {
+	display:inline-block;
+	position:relative;
+	padding:7px 10px;
+	border:2px solid;
+	border-color:#dbdbdb #5b5b5b #5b5b5b #dbdbdb;
+	border-radius:4px;
+	background:#c6c6c6;
+	line-height:1;
+	white-space:nowrap;
+	text-align:left;
+}
+.craft-gui .mcui-input,
+.craft-gui .mcui-arrow,
+.craft-gui .mcui-output {
+	display:inline-block;
+	vertical-align:middle;
+}
+.craft-gui .mcui-row {
+	display:block;
+	height:36px;
+}
+.craft-gui .mcui-arrow {
+	width:32px;
+	height:26px;
+	margin:0 22px;
+	background:url(https://static.wikia.nocookie.net/minecraft_ru_gamepedia/images/8/86/Grid_layout_Arrow_%28small%29.png) no-repeat;
+}
+.craft-gui .mcui-shapeless {
+	position:absolute;
+	top:6px;
+	right:6px;
+	width:19px;
+	height:15px;
+	background:url(https://static.wikia.nocookie.net/minecraft_ru_gamepedia/images/a/a9/Grid_layout_Shapeless.png) no-repeat;
+	cursor:help;
+}
+.invslot {
+	display:inline-block;
+	position:relative;
+	width:32px;
+	height:32px;
+	border:2px solid;
+	border-color:#373737 #fff #fff #373737;
+	background:#8b8b8b;
+	vertical-align:bottom;
+}
+.page-content .craft-gui .invslot {
+	box-sizing:content-box;
+}
+.invslot-large {
+	padding:8px;
+}
+.invslot-item {
+	display:block;
+	position:relative;
+	width:32px;
+	height:32px;
+}
+.invslot-item img {
+	image-rendering:pixelated;
+}
+.invslot-item .inv-sprite {
+	display:inline-block;
+	width:32px;
+	height:32px;
+	background-image:url(https://static.wikia.nocookie.net/minecraft_ru_gamepedia/images/0/07/InvCSS.png);
+	background-repeat:no-repeat;
+	vertical-align:top;
+}
+.invslot-text {
+	display:flex;
+	align-items:center;
+	justify-content:center;
+	width:32px;
+	height:32px;
+	overflow:hidden;
+	font-size:9px;
+	line-height:1;
+	text-align:center;
+	white-space:normal;
+}
+.invslot-stacksize {
+	position:absolute;
+	right:-2px;
+	bottom:-2px;
+	color:#fff;
+	font-size:16px;
+	font-weight:bold;
+	text-shadow:2px 2px 0 #3f3f3f;
+}
+.pi-image-thumbnail,
+.pixel-art img {
+	image-rendering:pixelated;
+}
+
 /* == Лицензия файла == */
 .license-box {
 	padding:8px 12px;
