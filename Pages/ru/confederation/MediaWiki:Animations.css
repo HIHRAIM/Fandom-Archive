@@ -1,0 +1,58 @@
+/* === Анимации (дочерний скрипт UWAnimation от Dr.Bryan) === */
+@keyframes confe-dropdown--slide-in {
+	from {
+		opacity:0;
+		translate:0 10px;
+	}
+	to {
+		opacity:1;
+		translate:0 0;
+	}
+}
+
+/* ==== Локальная навигация ==== */
+.fandom-community-header__local-navigation .wds-dropdown:is(:hover, .wds-is-active) > .wds-dropdown__content,
+.fandom-community-header__local-navigation .wds-dropdown:is(:hover, .wds-is-active)::before,
+.fandom-community-header__local-navigation .wds-dropdown:is(:hover, .wds-is-active)::after,
+.fandom-community-header__local-navigation .wds-dropdown-level-nested:hover > .wds-dropdown-level-nested__content {
+	animation:confe-dropdown--slide-in 0.4s ease;
+}
+
+/* ==== Инструменты вики ==== */
+.wiki-tools .wds-dropdown:is(:hover, .wds-is-active) > .wds-dropdown__content,
+.wiki-tools .wds-dropdown:is(:hover, .wds-is-active)::before,
+.wiki-tools .wds-dropdown:is(:hover, .wds-is-active)::after {
+	animation:confe-dropdown--slide-in 0.4s ease;
+}
+
+/* ==== Новая локальная навигация ==== */
+#community-navigation.community-navigation--new-wiki-nav .community-navigation__menu-panel.is-open {
+	animation:confe-dropdown--slide-in 0.4s ease;
+}
+
+@media (min-width:1044px) {
+	#community-navigation.community-navigation--new-wiki-nav .community-navigation__menu-subpanel.is-subpanel-open {
+		animation:confe-dropdown--slide-in 0.4s ease;
+	}
+}
+
+/* ==== Заголовок статьи ==== */
+.page-header .wds-dropdown:is(:hover, .wds-is-active) > .wds-dropdown__content,
+.page-header .wds-dropdown:is(:hover, .wds-is-active)::before,
+.page-header .wds-dropdown:is(:hover, .wds-is-active)::after {
+	animation:confe-dropdown--slide-in 0.4s ease;
+}
+
+/* ==== Discord в профайле ==== */
+.user-identity-social .wds-dropdown:is(:hover, .wds-is-active) > .wds-dropdown__content,
+.user-identity-social .wds-dropdown:is(:hover, .wds-is-active)::before,
+.user-identity-social .wds-dropdown:is(:hover, .wds-is-active)::after {
+	animation:confe-dropdown--slide-in 0.4s ease;
+}
+
+/* ==== Панель инструментов ==== */
+.WikiaBarWrapper .wds-dropdown:is(:hover, .wds-is-active) > .wds-dropdown__content,
+.WikiaBarWrapper .wds-dropdown:is(:hover, .wds-is-active)::before,
+.WikiaBarWrapper .wds-dropdown:is(:hover, .wds-is-active)::after {
+	animation:confe-dropdown--slide-in 0.4s ease;
+}
