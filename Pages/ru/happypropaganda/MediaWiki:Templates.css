@@ -1,0 +1,412 @@
+/* == Шаблоны == */
+/* === Инфобоксы === */
+.page-content .portable-infobox {
+	--pi-border-color:var(--hp-line);
+	--wds-tab-color:var(--hp-text);
+	--wds-tab-color--hover:var(--hp-text);
+	background-color:var(--hp-window);
+	border:1px solid var(--hp-frame);
+	border-radius:0;
+	font-family:var(--hp-font);
+}
+
+.page-content .portable-infobox .pi-border-color {
+	border-color:var(--hp-line);
+}
+
+/* ==== Заголовок ==== */
+.page-content .portable-infobox .pi-title {
+	padding:8px 14px;
+	background:var(--hp-bar);
+	color:var(--hp-cream-text);
+	font-family:var(--hp-font);
+	font-size:1.0625rem;
+	font-weight:700;
+	line-height:1.35;
+	text-align:center;
+}
+
+.page-content .portable-infobox .pi-title a {
+	color:var(--hp-cream-text);
+}
+
+/* ==== Шапки групп ==== */
+.page-content .portable-infobox .pi-header {
+	display:flex;
+	align-items:center;
+	gap:10px;
+	padding:7px 16px;
+	background-color:var(--hp-surface-strong);
+	color:var(--hp-text);
+	font-family:var(--hp-font);
+	font-size:0.875rem;
+	font-weight:700;
+	line-height:1.4;
+	text-align:left;
+}
+
+.page-content .portable-infobox .pi-header::before {
+	content:"";
+	flex:0 0 auto;
+	width:7px;
+	height:7px;
+	background-color:var(--hp-accent);
+}
+
+.page-content .portable-infobox .pi-collapse .pi-header {
+	padding-right:40px;
+}
+
+/* ==== Строки ==== */
+.page-content .portable-infobox .pi-data {
+	padding:7px 16px;
+	border-bottom:1px dotted var(--hp-line);
+}
+
+.page-content .portable-infobox .pi-data:last-child {
+	border-bottom:0;
+}
+
+.page-content .portable-infobox .pi-data-label {
+	color:var(--hp-muted);
+	font-size:0.8125rem;
+	font-weight:500;
+	line-height:1.5;
+}
+
+.page-content .portable-infobox .pi-data-value {
+	color:var(--hp-text);
+	font-size:0.875rem;
+	line-height:1.5;
+}
+
+.page-content .portable-infobox .pi-horizontal-group .pi-horizontal-group-item {
+	text-align:center;
+}
+
+.page-content .portable-infobox .pi-horizontal-group .pi-data-label {
+	padding:7px 10px 2px;
+	border-top:1px solid var(--hp-line);
+}
+
+.page-content .portable-infobox .pi-horizontal-group .pi-data-value {
+	padding:0 10px 7px;
+}
+
+.page-content .portable-infobox .pi-horizontal-group .pi-horizontal-group-item + .pi-horizontal-group-item {
+	border-left:1px solid var(--hp-line);
+}
+
+/* ==== Изображения ==== */
+.page-content .portable-infobox .pi-image {
+	padding:14px 16px 0;
+}
+
+.page-content .portable-infobox .pi-image-thumbnail {
+	box-sizing:border-box;
+	background-color:var(--hp-cream);
+	border:1px solid var(--hp-frame);
+}
+
+.page-content .portable-infobox .pi-caption {
+	padding:8px 16px 4px;
+	color:var(--hp-muted);
+	font-size:0.8125rem;
+	font-style:normal;
+	line-height:1.45;
+	text-align:center;
+}
+
+.page-content .portable-infobox .pi-image + .pi-group,
+.page-content .portable-infobox .pi-image + .pi-data,
+.page-content .portable-infobox .pi-image-collection + .pi-group,
+.page-content .portable-infobox .pi-image-collection + .pi-data,
+.page-content .portable-infobox .pi-caption + .pi-group {
+	margin-top:14px;
+}
+
+/* ==== Вкладки изображений ==== */
+.page-content .portable-infobox .pi-image-collection .wds-tabs__wrapper {
+	margin:0 16px;
+	border-bottom:1px solid var(--hp-line);
+}
+
+.page-content .portable-infobox .pi-image-collection .wds-tabs__tab {
+	color:var(--hp-muted);
+	font-family:var(--hp-font);
+	font-size:0.8125rem;
+	font-weight:500;
+}
+
+.page-content .portable-infobox .pi-image-collection .wds-tabs__tab.wds-is-current {
+	color:var(--hp-text);
+	box-shadow:inset 0 -3px 0 var(--hp-accent);
+}
+
+.page-content .portable-infobox .pi-image-collection .wds-tabs__tab.wds-is-current::after {
+	display:none;
+}
+
+/* ==== Навигация ==== */
+.page-content .portable-infobox .pi-navigation {
+	padding:8px 16px;
+	background-color:var(--hp-surface);
+	font-size:0.8125rem;
+	font-weight:500;
+	text-align:center;
+}
+
+/* === Плашки === */
+.page-content .mbox {
+	--hp-mbox-accent:var(--hp-frame);
+	display:flex !important;
+	min-height:0 !important;
+	margin:0 0 16px !important;
+	background-color:var(--hp-window) !important;
+	border-style:solid !important;
+	border-width:1px 1px 1px 4px !important;
+	border-top-color:var(--hp-frame) !important;
+	border-right-color:var(--hp-frame) !important;
+	border-bottom-color:var(--hp-frame) !important;
+	border-left-color:var(--hp-mbox-accent) !important;
+	border-radius:0 !important;
+	font-family:var(--hp-font);
+}
+
+.page-content .mbox-type-important {
+	--hp-mbox-accent:var(--theme-alert-color);
+}
+
+.page-content .mbox-type-moderate {
+	--hp-mbox-accent:var(--theme-warning-color);
+}
+
+.page-content .mbox-type-minor {
+	--hp-mbox-accent:var(--hp-accent);
+}
+
+.page-content .mbox .mbox__content {
+	display:flex !important;
+	align-items:center;
+	gap:16px;
+	padding:12px 40px 13px 16px !important;
+}
+
+.page-content .mbox .mbox__content__image {
+	display:block !important;
+	flex:0 0 auto;
+	width:auto !important;
+	padding:0 !important;
+	line-height:0;
+}
+
+.page-content .mbox .mbox__content__wrapper {
+	display:block !important;
+	flex:1 1 auto;
+	min-width:0;
+}
+
+.page-content .mbox .mbox__content__header {
+	margin-bottom:3px;
+	color:var(--hp-text);
+	font-size:0.9375rem;
+	font-weight:700 !important;
+	line-height:1.4;
+}
+
+.page-content .mbox .mbox__content__text {
+	color:rgba(var(--hp-text--rgb),0.9);
+	font-size:0.875rem;
+	line-height:1.55;
+}
+
+.page-content .mbox .mbox__content__text__comment {
+	margin-top:6px;
+	color:var(--hp-muted);
+	font-size:0.8125rem !important;
+	line-height:1.5;
+}
+
+.page-content .mbox .mbox__content__aside {
+	display:block !important;
+	flex:0 0 auto;
+	width:auto !important;
+	max-width:30%;
+	padding:0 0 0 16px !important;
+	border-left:1px solid var(--hp-line) !important;
+	font-size:0.8125rem;
+	line-height:1.5;
+	text-align:left !important;
+}
+
+.page-content .mbox .mbox__close {
+	top:8px !important;
+	right:10px !important;
+	width:18px;
+	height:18px;
+	padding:0 !important;
+	border:1px solid var(--hp-line-strong);
+	color:var(--hp-muted) !important;
+	font-size:0.75rem !important;
+	font-weight:400 !important;
+	line-height:16px;
+	text-align:center;
+}
+
+.page-content .mbox .mbox__close::before {
+	content:"×";
+}
+
+.page-content .mbox .mbox__close:hover {
+	background-color:var(--hp-accent);
+	border-color:var(--hp-accent);
+	color:var(--hp-accent-label) !important;
+}
+
+/* === Хатноты === */
+.page-content .hatnote {
+	margin:0 0 12px;
+	padding:5px 12px;
+	background-color:var(--hp-surface);
+	border-left:3px solid var(--hp-frame);
+	color:var(--hp-muted);
+	font-size:0.875rem;
+	font-style:normal;
+	line-height:1.5;
+}
+
+.page-content dl:has(> dd > i > .hatnote) {
+	margin:0;
+}
+
+.page-content dd:has(> i > .hatnote) {
+	margin:0;
+}
+
+.page-content i:has(> .hatnote) {
+	font-style:normal;
+}
+
+/* === Примечания === */
+.page-content .mw-references-wrap {
+	padding:10px 16px 10px 18px;
+	background-color:var(--hp-surface);
+	border:1px solid var(--hp-line-strong);
+	border-left:3px solid var(--hp-frame);
+	font-size:0.8125rem;
+	line-height:1.55;
+}
+
+.page-content .mw-references-wrap .references {
+	margin-top:0;
+	margin-bottom:0;
+}
+
+.page-content .mw-references-wrap .references li {
+	margin-bottom:4px;
+}
+
+.page-content .mw-references-wrap .references li:last-child {
+	margin-bottom:0;
+}
+
+.page-content .mw-cite-backlink {
+	font-size:0.8125rem;
+	font-weight:700;
+}
+
+/* === Цитаты === */
+.page-content .pull-quote {
+	position:relative;
+	display:flow-root;
+	margin:16px 0 20px;
+	padding:14px 20px 12px 56px;
+	background-color:var(--hp-window);
+	border:1px solid var(--hp-frame);
+	border-left:3px solid var(--hp-accent);
+	font-style:normal;
+}
+
+.page-content .pull-quote::before {
+	position:absolute;
+	top:10px;
+	left:16px;
+	width:auto;
+	height:auto;
+	overflow:visible;
+	color:var(--hp-accent);
+	font-family:var(--hp-font);
+	font-size:2.75rem;
+	font-weight:700;
+	line-height:1;
+}
+
+.page-content .pull-quote__text {
+	color:var(--hp-text);
+	font-size:1rem;
+	font-style:normal;
+	line-height:1.6;
+}
+
+.page-content .pull-quote__text p {
+	margin:0;
+}
+
+.page-content .pull-quote__source {
+	margin-top:6px;
+	color:var(--hp-muted);
+	font-size:0.8125rem;
+	font-weight:500;
+	line-height:1.5;
+}
+
+.page-content .pull-quote__source::before {
+	content:"— ";
+}
+
+.page-content .pull-quote__source cite {
+	font-style:normal;
+}
+
+/* === Навбоксы === */
+.page-content .hp-navbox {
+	width:100%;
+	margin:24px 0 0;
+	background-color:var(--hp-window);
+	border:1px solid var(--hp-frame);
+	border-collapse:collapse;
+	font-family:var(--hp-font);
+	font-size:0.875rem;
+}
+
+.page-content .hp-navbox .hp-navbox__head {
+	padding:7px 14px;
+	background:var(--hp-bar);
+	color:var(--hp-cream-text);
+	font-size:0.9375rem;
+	font-weight:500;
+	text-align:center;
+}
+
+.page-content .hp-navbox .hp-navbox__head a {
+	color:var(--hp-cream-text);
+}
+
+.page-content .hp-navbox .hp-navbox__label {
+	width:1%;
+	padding:7px 14px;
+	background-color:var(--hp-surface-strong);
+	border-top:1px solid var(--hp-line);
+	color:var(--hp-text);
+	font-weight:700;
+	text-align:right;
+	vertical-align:middle;
+	white-space:nowrap;
+}
+
+.page-content .hp-navbox .hp-navbox__items {
+	padding:7px 14px;
+	border-top:1px solid var(--hp-line);
+	border-left:1px solid var(--hp-line);
+	line-height:1.7;
+}
