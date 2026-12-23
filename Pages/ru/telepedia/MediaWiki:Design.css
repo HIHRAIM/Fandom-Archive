@@ -1334,6 +1334,12 @@ body:not(.mainpage) .page-content .blog-listing__create-post {
 	border-radius:var(--pedia-radius-sm);
 }
 
+.theme-fandomdesktop-light .pedia-row--framed img {
+	padding:4px;
+	background-color:var(--pedia-accent);
+	border-color:var(--pedia-accent);
+}
+
 .pedia-row--avatar .UserAvatarFetch {
 	position:relative;
 	flex:none;
